@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:04,460
+JASUR: Ustoz loyiha ishini ingliz tilida topshiring dedi, men esa inglizchani bilmayman!
+
+2
+00:00:04,460 --> 00:00:07,060
+DIKTOR: Tanishmi? Like bosib turing, yechimi bor.
+
+3
+00:00:07,060 --> 00:00:11,190
+DIKTOR: Tadris ey-ay botida tilni tanlaysiz: o'zbek, rus, ingliz yoki qoraqalpoq.
+
+4
+00:00:11,190 --> 00:00:15,550
+DIKTOR: Mavzuni yozasiz, yigirma soniyada tanlagan tilingizda tayyor loyiha ishi.
+
+5
+00:00:15,550 --> 00:00:18,140
+DIKTOR: Bot ssilkasi profildagi shapkada, hoziroq o'ting!
