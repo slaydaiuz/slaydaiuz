@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,590
+JASUR: Loyiha ishi ertaga topshiriladi, men esa hali boshlamadim!
+
+2
+00:00:03,590 --> 00:00:05,320
+DIKTOR: Tanishmi? Like bosib turing, yechimi bor.
+
+3
+00:00:05,320 --> 00:00:10,200
+DIKTOR: Tadris ey-ay botiga mavzuni yozasiz, yigirma soniyada tayyor loyiha ishi qo'lingizda.
+
+4
+00:00:10,200 --> 00:00:14,000
+DIKTOR: Kirish, maqsad, natija va xulosa, hammasi tartibli.
+
+5
+00:00:14,000 --> 00:00:16,860
+DIKTOR: Bot ssilkasi profildagi shapkada, hoziroq o'ting!
