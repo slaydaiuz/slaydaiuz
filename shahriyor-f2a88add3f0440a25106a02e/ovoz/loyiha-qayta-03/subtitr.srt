@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,110
+DIKTOR: Be-es-be nazorat ishlari yaqin, loyiha ishlari mavsumi boshlandi!
+
+2
+00:00:03,110 --> 00:00:09,400
+USTOZ: Bu men bergan mavzu emas-ku! Ma'lumotlar ham xato! Qayta ishlang, Tadris ey-ay bilan ideal qilib!
+
+3
+00:00:09,400 --> 00:00:11,960
+DIKTOR: Tanishmi? Like bosib turing, yechimi bor.
+
+4
+00:00:11,960 --> 00:00:17,970
+DIKTOR: Botga ustoz bergan mavzuni yozasiz, tilni tanlaysiz, yigirma soniyada to'liq, tartibli loyiha ishi tayyor.
+
+5
+00:00:17,970 --> 00:00:20,870
+DIKTOR: Bot ssilkasi profildagi shapkada, hoziroq o'ting!
