@@ -1,0 +1,7 @@
+TIMELINE  (jami: 00:19.84)
+
+00:00.00 - 00:04.38 | DIKTOR | intriguing | Sinfdagi Sarvar hammaga loyiha ishini uch daqiqada yasab berib, yigirma mingdan pul olyapti!
+00:04.38 - 00:06.11 | DILNOZA | curious | Qanday qilyapti o'zi?
+00:06.11 - 00:08.55 | DIKTOR | confident | Sirini bilmoqchi bo'lsangiz, like bosib turing.
+00:08.55 - 00:17.02 | DIKTOR | energetic | Bilsak, Sarvar Tadris ey-ay da qilar ekan! O'quvchi bo'limida loyiha ishini tanlaysiz, mavzu, ismingiz va bet sonini yozasiz, uch daqiqada tayyor!
+00:17.02 - 00:19.84 | DIKTOR | urgent | Bot ssilkasi profil shapkasida, hoziroq botga o'ting!
