@@ -1,0 +1,7 @@
+TIMELINE  (jami: 00:20.87)
+
+00:00.00 - 00:03.11 | DIKTOR | urgent | Be-es-be nazorat ishlari yaqin, loyiha ishlari mavsumi boshlandi!
+00:03.11 - 00:09.40 | USTOZ | angry | Bu men bergan mavzu emas-ku! Ma'lumotlar ham xato! Qayta ishlang, Tadris ey-ay bilan ideal qilib!
+00:09.40 - 00:11.96 | DIKTOR | confident | Tanishmi? Like bosib turing, yechimi bor.
+00:11.96 - 00:17.97 | DIKTOR | energetic | Botga ustoz bergan mavzuni yozasiz, tilni tanlaysiz, yigirma soniyada to'liq, tartibli loyiha ishi tayyor.
+00:17.97 - 00:20.87 | DIKTOR | urgent | Bot ssilkasi profildagi shapkada, hoziroq o'ting!
