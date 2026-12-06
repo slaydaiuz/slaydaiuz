@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,570
+MALIKA: Guruhda besh kishimiz, loyihani yana yolg'iz o'zim qilyapman!
+
+2
+00:00:03,570 --> 00:00:06,680
+DIKTOR: Tanishmi? Like bosib turing, yechimi bor.
+
+3
+00:00:06,680 --> 00:00:11,880
+DIKTOR: Tadris ey-ay botiga mavzuni yozasiz, yigirma soniyada to'liq loyiha ishi tayyor.
+
+4
+00:00:11,880 --> 00:00:15,020
+DIKTOR: Endi butun tun emas, atigi yigirma soniya!
+
+5
+00:00:15,020 --> 00:00:18,060
+DIKTOR: Bot ssilkasi profildagi shapkada, hoziroq o'ting!
