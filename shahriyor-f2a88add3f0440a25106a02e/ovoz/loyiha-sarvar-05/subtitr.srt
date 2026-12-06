@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:04,380
+DIKTOR: Sinfdagi Sarvar hammaga loyiha ishini uch daqiqada yasab berib, yigirma mingdan pul olyapti!
+
+2
+00:00:04,380 --> 00:00:06,110
+DILNOZA: Qanday qilyapti o'zi?
+
+3
+00:00:06,110 --> 00:00:08,550
+DIKTOR: Sirini bilmoqchi bo'lsangiz, like bosib turing.
+
+4
+00:00:08,550 --> 00:00:17,020
+DIKTOR: Bilsak, Sarvar Tadris ey-ay da qilar ekan! O'quvchi bo'limida loyiha ishini tanlaysiz, mavzu, ismingiz va bet sonini yozasiz, uch daqiqada tayyor!
+
+5
+00:00:17,020 --> 00:00:19,840
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq botga o'ting!
