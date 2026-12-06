@@ -1,0 +1,15 @@
+﻿1
+00:00:00,000 --> 00:00:04,920
+MUHLISA: Guruhimiz loyihani Chat-ji-pi-ti va Jemini da qilib ko'rdi, lekin ko'ngildagidek chiqmadi!
+
+2
+00:00:04,920 --> 00:00:07,540
+DIKTOR: Tanishmi? Like bosib turing, yechimi bor.
+
+3
+00:00:07,540 --> 00:00:15,780
+DIKTOR: Muhlisa guruhi Tadris ey-ay ni sinab ko'rdi: mavzuni yozdi, uch daqiqada titul, reja va adabiyotlari bilan ideal loyiha ishi tayyor! Vaqtida topshirdi!
+
+4
+00:00:15,780 --> 00:00:18,350
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
