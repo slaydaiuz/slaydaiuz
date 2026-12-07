@@ -1,0 +1,6 @@
+TIMELINE  (jami: 00:35.27)
+
+00:00.00 - 00:07.07 | USTOZ | news | Maktablarda qishki ta'til qachon boshlanishi aniq bo'ldi! Uchinchi chorak esa ta'tildan keyin boshlanishi kutilmoqda.
+00:07.07 - 00:20.16 | USTOZ | friendly | Like bosing, sanalarni eshitasiz. Ungacha bitta narsa: Tadris ey-ay botida imtihonlar uchun loyiha ishini ikki daqiqada tayyorlasangiz bo'ladi. Bot manzili profildagi shapkada.
+00:20.16 - 00:31.68 | USTOZ | clear | Ta'til yigirma sakkizinchi dekabr, dushanbadan. Yigirma olti va yigirma yettinchi dekabr dam olish kunlari, demak o'quvchilar yigirma beshinchi dekabrdan ta'tilga chiqishi mumkin.
+00:31.68 - 00:35.27 | USTOZ | warm | Videoni sinfdoshlaringizga ulashing va obuna bo'ling!
