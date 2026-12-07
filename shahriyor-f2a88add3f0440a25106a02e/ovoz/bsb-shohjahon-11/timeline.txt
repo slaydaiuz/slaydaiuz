@@ -1,0 +1,7 @@
+TIMELINE  (jami: 00:20.76)
+
+00:00.00 - 00:04.87 | DIKTOR | dramatic | O'tgan chorak Shohjahonning guruhi adabiyotdan loyiha ishini topshira olmagan edi.
+00:04.87 - 00:08.50 | SHOHJAHON | confident | Bu safar BSB da sinfda hammadan oldin topshiramiz!
+00:08.50 - 00:11.01 | DIKTOR | intriguing | Qanday deysizmi? Like bosib turing.
+00:11.01 - 00:17.89 | DIKTOR | energetic | Tadris ey-ay da yangi bo'lim ochildi: Loyiha ishi! Mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor!
+00:17.89 - 00:20.76 | DIKTOR | urgent | Bot ssilkasi profil shapkasida, hoziroq o'ting!
