@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,550
+ALISHER: Akam o'n yil oldin loyihani qo'lda yozardi, men esa...
+
+2
+00:00:03,550 --> 00:00:07,810
+DIKTOR: O'shanda kutubxona, qalin kitoblar, uch kecha uyqusiz yozish edi.
+
+3
+00:00:07,810 --> 00:00:10,760
+DIKTOR: Bugun-chi? Like bosib turing, farqini ko'rasiz.
+
+4
+00:00:10,760 --> 00:00:17,630
+DIKTOR: Tadris ey-ay botiga mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor loyiha ishi qo'lingizda!
+
+5
+00:00:17,630 --> 00:00:20,430
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
