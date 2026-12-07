@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:04,850
+DIKTOR: Loyiha ishini ertaga topshirish kerak, siz hali boshlamadingizmi? Bu video siz uchun!
+
+2
+00:00:04,850 --> 00:00:07,980
+SHOXJAHON: Soat o'n bir bo'ldi, men hali mavzuni ham o'qimadim!
+
+3
+00:00:07,980 --> 00:00:09,730
+DIKTOR: Like bosib turing, yechimi bor.
+
+4
+00:00:09,730 --> 00:00:17,550
+DIKTOR: Tadris ey-ay botiga mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor loyiha ishi qo'lingizda. Ertalab bemalol topshirasiz!
+
+5
+00:00:17,550 --> 00:00:20,270
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
