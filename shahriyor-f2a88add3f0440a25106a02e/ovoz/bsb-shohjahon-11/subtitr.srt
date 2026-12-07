@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:04,870
+DIKTOR: O'tgan chorak Shohjahonning guruhi adabiyotdan loyiha ishini topshira olmagan edi.
+
+2
+00:00:04,870 --> 00:00:08,500
+SHOHJAHON: Bu safar BSB da sinfda hammadan oldin topshiramiz!
+
+3
+00:00:08,500 --> 00:00:11,010
+DIKTOR: Qanday deysizmi? Like bosib turing.
+
+4
+00:00:11,010 --> 00:00:17,890
+DIKTOR: Tadris ey-ay da yangi bo'lim ochildi: Loyiha ishi! Mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor!
+
+5
+00:00:17,890 --> 00:00:20,760
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
