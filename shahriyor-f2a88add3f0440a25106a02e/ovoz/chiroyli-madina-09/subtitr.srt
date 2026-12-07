@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:02,510
+MADINA: Sinfda eng chiroyli loyiha kimniki? Meniki!
+
+2
+00:00:02,510 --> 00:00:07,650
+DIKTOR: Siz ham shunday bo'lishni xohlaysizmi? Like bosib turing, sirini aytaman.
+
+3
+00:00:07,650 --> 00:00:15,810
+DIKTOR: Tadris ey-ay botiga mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada titul, reja va rasmlari bilan chiroyli loyiha ishi tayyor!
+
+4
+00:00:16,210 --> 00:00:18,670
+USTOZ: Bolalar, mana shunday loyiha qilish kerak!
+
+5
+00:00:18,670 --> 00:00:21,620
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
