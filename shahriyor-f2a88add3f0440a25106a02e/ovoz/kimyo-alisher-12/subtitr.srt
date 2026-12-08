@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:05,840
+ALISHER: Kimyo o'qituvchimiz loyiha ishi mavzusini berdi... Qayerdan ideal qilib tayyorlayman?
+
+2
+00:00:05,840 --> 00:00:08,650
+DIKTOR: Sizda ham shunaqa bo'lganmi? Like bosib turing!
+
+3
+00:00:08,650 --> 00:00:15,670
+DIKTOR: Tadris ey-ay botida istalgan fandan loyiha ishi bor: mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor!
+
+4
+00:00:15,670 --> 00:00:18,280
+ALISHER: Kimyo loyiham o'z vaqtida topshirildi!
+
+5
+00:00:18,280 --> 00:00:22,310
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting. Botimizda kutib qolamiz!
