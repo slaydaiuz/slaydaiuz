@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,160
+DIKTOR: To'xtang! Birinchi loyiha ishingizga pul to'lamang! Like bosib turing!
+
+2
+00:00:03,160 --> 00:00:05,990
+JASUR: Nega?! Men birinchisiga yigirma ming so'm berdim-ku!
+
+3
+00:00:05,990 --> 00:00:13,480
+DIKTOR: Tadris ey-ay botida BIRINCHI loyiha ishingiz BEPUL! Mavzuni yozasiz, bet sonini tanlaysiz, rejani tasdiqlaysiz. Ikki daqiqada tayyor!
+
+4
+00:00:13,480 --> 00:00:16,070
+JASUR: Eh, yigirma mingim... Mayli, ukamga aytaman!
+
+5
+00:00:16,070 --> 00:00:19,820
+DIKTOR: Sinf guruhingizga tashlang! Bot ssilkasi profil shapkasida, hoziroq o'ting!
