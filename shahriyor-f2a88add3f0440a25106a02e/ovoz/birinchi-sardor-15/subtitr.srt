@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:07,560
+DIKTOR: Sinfingizda doim birinchi topshiradigan o'sha bola bormi? Bugun uning sirini ochamiz. Like bosib turing!
+
+2
+00:00:07,560 --> 00:00:09,940
+SARDOR: Hamma hali mavzu tanlayapti... men esa allaqachon topshirdim.
+
+3
+00:00:09,940 --> 00:00:17,380
+DIKTOR: Uning siri Tadris ey-ay boti! Mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor loyiha ishi!
+
+4
+00:00:17,380 --> 00:00:19,610
+SARDOR: Endi bu sir sizniki ham.
+
+5
+00:00:19,610 --> 00:00:22,420
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
