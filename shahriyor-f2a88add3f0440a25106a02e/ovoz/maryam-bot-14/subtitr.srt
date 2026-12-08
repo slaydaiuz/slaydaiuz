@@ -1,0 +1,15 @@
+﻿1
+00:00:00,000 --> 00:00:04,800
+MARYAM: Aziz o'quvchilar, botimiz faqat loyiha ishi bilan cheklanib qolmagan! Like bosib turing!
+
+2
+00:00:04,800 --> 00:00:13,500
+MARYAM: Tadris ey-ay botida mustaqil ish, turli animatsiyali prezentatsiyalar va eng muhimi, test-kviz bo'limi ham bor. Barchangiz uchun qulay!
+
+3
+00:00:13,500 --> 00:00:18,620
+MARYAM: Yana bir narsa: loyiha ishlarini yaxshi qilib, vaqtida tayyorlash esingizdan chiqmasin!
+
+4
+00:00:18,620 --> 00:00:23,360
+MARYAM: Bot ssilkasi profil shapkasida. Aziz o'quvchilar, botimizda kutib qolamiz!
