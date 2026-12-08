@@ -1,0 +1,7 @@
+TIMELINE  (jami: 00:22.31)
+
+00:00.00 - 00:05.84 | ALISHER | worried, thoughtful | Kimyo o'qituvchimiz loyiha ishi mavzusini berdi... Qayerdan ideal qilib tayyorlayman?
+00:05.84 - 00:08.65 | DIKTOR | friendly | Sizda ham shunaqa bo'lganmi? Like bosib turing!
+00:08.65 - 00:15.67 | DIKTOR | energetic | Tadris ey-ay botida istalgan fandan loyiha ishi bor: mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor!
+00:15.67 - 00:18.28 | ALISHER | happy, proud | Kimyo loyiham o'z vaqtida topshirildi!
+00:18.28 - 00:22.31 | DIKTOR | urgent | Bot ssilkasi profil shapkasida, hoziroq o'ting. Botimizda kutib qolamiz!
