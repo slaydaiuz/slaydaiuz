@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:04,770
+DIKTOR: Soat yigirma uch ellik to'qqiz. Loyiha ertaga. Taymer boshlandi! Like bosib turing!
+
+2
+00:00:04,770 --> 00:00:07,360
+DONIYOR: Yigirma bet?! Bir kechada?! Tamom, ulgurmayman...
+
+3
+00:00:07,360 --> 00:00:13,890
+DIKTOR: Shoshmang! Tadris ey-ay botini oching. Mavzuni yozasiz, bet sonini tanlaysiz, rejani tasdiqlaysiz. Ikki daqiqada tayyor!
+
+4
+00:00:13,890 --> 00:00:18,500
+DONIYOR: Soat nol nol nol bir... loyiha tayyor. Endi uxlasam bo'ladi!
+
+5
+00:00:18,500 --> 00:00:21,000
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
