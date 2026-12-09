@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,380
+DIKTOR: Ustoz har safar aynan bitta qizni maqtaydi. Nega aynan u? Sirini ochamiz, like bosib turing!
+
+2
+00:00:05,380 --> 00:00:09,560
+ZARINA: Hamma kechasi bilan loyiha yozdi... men esa to'yib uxladim.
+
+3
+00:00:09,560 --> 00:00:16,250
+DIKTOR: Uning siri Tadris ey-ay boti! Mavzuni yozasiz, bet sonini tanlaysiz, ikki daqiqada tayyor loyiha ishi. Birinchisi bepul!
+
+4
+00:00:16,650 --> 00:00:19,940
+USTOZ: Zarina, yana birinchi! Barakalla!
+
+5
+00:00:19,940 --> 00:00:21,380
+ZARINA: Endi navbat sizda.
+
+6
+00:00:21,780 --> 00:00:24,270
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
