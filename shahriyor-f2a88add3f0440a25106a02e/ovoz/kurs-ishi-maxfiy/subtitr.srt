@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:09,160
+DIKTOR: Guruhingizda kurs ishini bir kechada tugatgan bitta talaba bor. Uning sirini aytaman... faqat hech kimga aytmang.
+
+2
+00:00:09,160 --> 00:00:14,010
+DIKTOR: Izohda «bot» deb yozing, sirni lichkaga tashlaymiz.
+
+3
+00:00:14,010 --> 00:00:18,370
+DIKTOR: Tadris ey-ay saytida Kurs ishi bo'limi: mavzu, fan, titul va betlar soni.
+
+4
+00:00:18,370 --> 00:00:24,050
+DIKTOR: Besh-o'n daqiqada titul, mundarija, uch bob va adabiyotlar tayyor.
+
+5
+00:00:24,050 --> 00:00:27,070
+DIKTOR: Word'da o'qib, o'zingizga moslaysiz.
+
+6
+00:00:27,070 --> 00:00:32,180
+DIKTOR: Sir o'rtamizda... Izohda «bot» deb yozing va obuna bo'ling.
