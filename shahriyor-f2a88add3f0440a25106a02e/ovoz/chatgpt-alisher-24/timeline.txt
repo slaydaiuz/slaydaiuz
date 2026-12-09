@@ -1,0 +1,8 @@
+TIMELINE  (jami: 00:22.25)
+
+00:00.00 - 00:07.58 | ALISHER | worried, frustrated complaint | Loyiha ishini tayyorlab beradigan ishonchli bot yo'q... ChatGPT esa xato ma'lumot beradi. Endi ustozga nima deyman?!
+00:07.58 - 00:08.60 | DIKTOR | friendly, knowing | Tanishmi? Like bosib turing!
+00:08.60 - 00:15.67 | ALISHER | excited, fast, relieved | Topdim! Tadris ey-ay boti! Mavzuni yozaman, bet sonini tanlayman, uch daqiqada tayyor loyiha ishi!
+00:15.67 - 00:17.72 | DIKTOR | energetic | Birinchi loyiha ishingiz esa bepul!
+00:18.12 - 00:19.58 | USTOZ | pleased, warm | Barakalla, Alisher!
+00:19.58 - 00:22.25 | DIKTOR | urgent | Bot ssilkasi profil shapkasida, hoziroq o'ting!
