@@ -1,0 +1,8 @@
+TIMELINE  (jami: 00:32.18)
+
+00:00.00 - 00:09.16 | DIKTOR | pichirlab, sirli | Guruhingizda kurs ishini bir kechada tugatgan bitta talaba bor. Uning sirini aytaman... faqat hech kimga aytmang.
+00:09.16 - 00:14.01 | DIKTOR | pichirlab | Izohda «bot» deb yozing, sirni lichkaga tashlaymiz.
+00:14.01 - 00:18.37 | DIKTOR | sirli, aniq | Tadris ey-ay saytida Kurs ishi bo'limi: mavzu, fan, titul va betlar soni.
+00:18.37 - 00:24.05 | DIKTOR | sirli, hayajon | Besh-o'n daqiqada titul, mundarija, uch bob va adabiyotlar tayyor.
+00:24.05 - 00:27.07 | DIKTOR | iliq pichir | Word'da o'qib, o'zingizga moslaysiz.
+00:27.07 - 00:32.18 | DIKTOR | pichirlab, chaqiruv | Sir o'rtamizda... Izohda «bot» deb yozing va obuna bo'ling.
