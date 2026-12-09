@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,570
+DIKTOR: Kurs ishiga uch kun qoldi, siz esa hali mavzuni ham ochmadingizmi?
+
+2
+00:00:03,570 --> 00:00:05,070
+DIKTOR: Shoshmang, yechim bor!
+
+3
+00:00:05,070 --> 00:00:08,090
+DIKTOR: Izohda «bot» deb yozing, havolani lichkaga tashlaymiz.
+
+4
+00:00:08,090 --> 00:00:14,110
+DIKTOR: Tadris ey-ay saytida Kurs ishi bo'limini ochasiz, mavzu, fan va titulni yozib, betlar sonini tanlaysiz.
+
+5
+00:00:14,110 --> 00:00:18,150
+DIKTOR: Besh-o'n daqiqada titul, mundarija, uch bob va adabiyotlar tayyor!
+
+6
+00:00:18,150 --> 00:00:20,280
+DIKTOR: Word'da o'qib, o'zingizga moslaysiz.
+
+7
+00:00:20,280 --> 00:00:22,510
+DIKTOR: Izohda «bot» deb yozing va obuna bo'ling!
