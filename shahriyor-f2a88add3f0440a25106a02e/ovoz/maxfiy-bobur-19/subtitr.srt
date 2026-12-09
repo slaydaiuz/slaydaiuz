@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:06,870
+DIKTOR: Pss... Ustozingiz yoningizda bo'lsa, videoni yoping! Bu sir faqat o'quvchilar uchun. Like bosib turing!
+
+2
+00:00:06,870 --> 00:00:11,020
+BOBUR: Butun sinf loyiha ishidan qiynalyapti... men esa sirni bilaman.
+
+3
+00:00:11,020 --> 00:00:19,140
+DIKTOR: Tadris ey-ay boti! Mavzu, sinf, fan, bet soni — ikki daqiqada tayyor loyiha ishi. Birinchisi bepul!
+
+4
+00:00:19,540 --> 00:00:22,620
+USTOZ: Bobur, a'lo! Kim yordam berdi?
+
+5
+00:00:22,620 --> 00:00:24,190
+BOBUR: Sir, ustoz!
+
+6
+00:00:24,590 --> 00:00:29,570
+DIKTOR: Videoni faqat sinfdoshingizga jo'nating! Bot ssilkasi profil shapkasida, hoziroq o'ting!
