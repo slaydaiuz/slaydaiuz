@@ -1,0 +1,35 @@
+﻿1
+00:00:00,000 --> 00:00:05,920
+DIKTOR: Sherzod soat o'n bir qirq yettida sinf guruhiga bitta fayl tashladi... va uxlab qoldi.
+
+2
+00:00:05,920 --> 00:00:09,760
+DIKTOR: Izohda "BOT" deb yozing, shu botni o'rgataman! Like bosing!
+
+3
+00:00:09,760 --> 00:00:11,910
+DIKTOR: Ertalab... qirq yetti ta xabar!
+
+4
+00:00:11,910 --> 00:00:13,080
+SINFDOSH: Buni kim yasadi?!
+
+5
+00:00:13,480 --> 00:00:15,050
+QIZ: Menga ham yasab ber!
+
+6
+00:00:15,050 --> 00:00:18,270
+DIKTOR: Hatto a'lochi Malika ham yozibdi...
+
+7
+00:00:18,670 --> 00:00:21,620
+MALIKA: Sherzod, sirni butun sinfga ayt!
+
+8
+00:00:21,620 --> 00:00:26,110
+SHERZOD: Tadris ey-ay. Mavzu, sinf, bet soni... uch daqiqa.
+
+9
+00:00:26,510 --> 00:00:31,340
+DIKTOR: Birinchi loyiha ishingiz bepul! Bot ssilkasi profil shapkasida, hoziroq o'ting!
