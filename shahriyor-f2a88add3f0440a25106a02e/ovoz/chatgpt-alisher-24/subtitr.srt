@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:07,580
+ALISHER: Loyiha ishini tayyorlab beradigan ishonchli bot yo'q... ChatGPT esa xato ma'lumot beradi. Endi ustozga nima deyman?!
+
+2
+00:00:07,580 --> 00:00:08,600
+DIKTOR: Tanishmi? Like bosib turing!
+
+3
+00:00:08,600 --> 00:00:15,670
+ALISHER: Topdim! Tadris ey-ay boti! Mavzuni yozaman, bet sonini tanlayman, uch daqiqada tayyor loyiha ishi!
+
+4
+00:00:15,670 --> 00:00:17,720
+DIKTOR: Birinchi loyiha ishingiz esa bepul!
+
+5
+00:00:18,120 --> 00:00:19,580
+USTOZ: Barakalla, Alisher!
+
+6
+00:00:19,580 --> 00:00:22,250
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
