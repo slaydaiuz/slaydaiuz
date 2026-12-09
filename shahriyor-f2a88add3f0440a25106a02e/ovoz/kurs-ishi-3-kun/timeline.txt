@@ -1,0 +1,9 @@
+TIMELINE  (jami: 00:22.51)
+
+00:00.00 - 00:03.57 | DIKTOR | shoshilinch, dramatik savol | Kurs ishiga uch kun qoldi, siz esa hali mavzuni ham ochmadingizmi?
+00:03.57 - 00:05.07 | DIKTOR | ishonchli, tinchlantiruvchi | Shoshmang, yechim bor!
+00:05.07 - 00:08.09 | DIKTOR | do'stona | Izohda «bot» deb yozing, havolani lichkaga tashlaymiz.
+00:08.09 - 00:14.11 | DIKTOR | tez, aniq | Tadris ey-ay saytida Kurs ishi bo'limini ochasiz, mavzu, fan va titulni yozib, betlar sonini tanlaysiz.
+00:14.11 - 00:18.15 | DIKTOR | hayajonli | Besh-o'n daqiqada titul, mundarija, uch bob va adabiyotlar tayyor!
+00:18.15 - 00:20.28 | DIKTOR | iliq | Word'da o'qib, o'zingizga moslaysiz.
+00:20.28 - 00:22.51 | DIKTOR | baland, chaqiruv | Izohda «bot» deb yozing va obuna bo'ling!
