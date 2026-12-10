@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:04,090
+DIKTOR: Har guruhda bitta shunaqa yigit bor: yuz kilo ko'taradi...
+
+2
+00:00:04,090 --> 00:00:06,870
+DIKTOR: ...lekin bitta slaydni ko'tarolmaydi!
+
+3
+00:00:06,870 --> 00:00:08,870
+DIKTOR: Like bosing, oxirida kulasiz!
+
+4
+00:00:08,870 --> 00:00:10,610
+RUSTAM: Taqdimot? Ertaga! Hozir mashg'ulot!
+
+5
+00:00:10,610 --> 00:00:13,620
+DIKTOR: Taqdimot ertaga. Rustamda esa bitta ham slayd yo'q.
+
+6
+00:00:13,620 --> 00:00:23,150
+DIKTOR: Kechqurun sportzalda, dam olish orasida Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada slaydlar tayyor! Birinchi slayd tekin.
+
+7
+00:00:23,150 --> 00:00:24,930
+DIKTOR: Ertasi kuni butun guruh qarsak chaldi!
+
+8
+00:00:24,930 --> 00:00:31,560
+DIKTOR: Guruhingizdagi sportchi yigitga jo'nating! Izohda bot deb yozing, lichkaga tashlaymiz. Obuna bo'ling!
