@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,690
+SANJAR: Kechqurun dekanatdan xabar keldi. Birinchi qatorni o'qib, qo'llarim titrab ketdi...
+
+2
+00:00:03,690 --> 00:00:08,790
+DIKTOR: Mustaqil ishlarni ertagacha topshirmagan talabalar sessiyaga kiritilmaydi.
+
+3
+00:00:08,790 --> 00:00:12,570
+SANJAR: Menda to'rtta fandan qarz bor... Sessiyaga kirmasam, onamga nima deyman?!
+
+4
+00:00:12,570 --> 00:00:16,570
+DIKTOR: Shoshmang! Buning yechimi bor! Like bosib turing va izohga «bot» deb yozing!
+
+5
+00:00:16,570 --> 00:00:19,560
+SANJAR: Tadris ey-ayni ochdim: mavzu, o'n bet. Har biri ikki daqiqada tayyor!
+
+6
+00:00:19,560 --> 00:00:24,400
+SANJAR: Ertalab to'rttala ishni topshirdim... va onamga qo'ng'iroq qildim: sessiyaga kiraman!
+
+7
+00:00:24,400 --> 00:00:29,760
+DIKTOR: Qarzi bor kursdoshingizga jo'nating! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
