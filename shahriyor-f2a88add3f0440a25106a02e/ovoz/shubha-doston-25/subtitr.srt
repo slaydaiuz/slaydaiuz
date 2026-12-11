@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:05,380
+DOSTON: Kecha loyiha ishimni topshirdim. Ustoz o'qib chiqdi... va birdan menga qaradi.
+
+2
+00:00:05,380 --> 00:00:06,820
+USTOZ: Doston, buni o'zing yozdingmi?
+
+3
+00:00:07,220 --> 00:00:09,090
+DIKTOR: Keyin nima bo'ldi? Like bosib turing!
+
+4
+00:00:09,090 --> 00:00:15,260
+DOSTON: Ha, ustoz. Reja shunday: kirish, uchta bob, xulosa. Hammasini tushuntirib beraman.
+
+5
+00:00:15,260 --> 00:00:22,980
+DIKTOR: Siri Tadris ey-ay botida! Mavzuni yozasiz, rejani o'zingiz tasdiqlaysiz, uch daqiqada tushunarli loyiha ishi tayyor. Birinchisi BEPUL!
+
+6
+00:00:23,380 --> 00:00:26,380
+USTOZ: Barakalla, Doston! Mavzuni zo'r tushunibsan.
+
+7
+00:00:26,380 --> 00:00:29,440
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
