@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:03,570
+DIKTOR: Akmal kunduzi o'qiydi, kechasi kafeda ishlaydi. Kontraktini o'zi to'laydi.
+
+2
+00:00:03,570 --> 00:00:08,580
+DIKTOR: Bir kecha, soat o'n birda telefoniga xabar keldi: kurs ishi ertaga!
+
+3
+00:00:08,580 --> 00:00:11,240
+AKMAL: Endi nima qilaman?.. Hali bitta bet ham yo'q...
+
+4
+00:00:11,240 --> 00:00:13,470
+DIKTOR: Like bosing, izohda «bot» deb yozing!
+
+5
+00:00:13,470 --> 00:00:17,490
+DIKTOR: Tanaffusda Tadris ey-ayni ochdi: mavzu, fan, titul, betlar soni.
+
+6
+00:00:17,490 --> 00:00:23,380
+DIKTOR: Besh-o'n daqiqada titul, mundarija, uch bob va adabiyotlar tayyor!
+
+7
+00:00:23,380 --> 00:00:25,040
+DIKTOR: Tongda Word'da o'qib chiqdi... va birinchi marta yengil nafas oldi.
+
+8
+00:00:25,040 --> 00:00:32,080
+DIKTOR: Ishlaydigan kursdoshingizga jo'nating! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
