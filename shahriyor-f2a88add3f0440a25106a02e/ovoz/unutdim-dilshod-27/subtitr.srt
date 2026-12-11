@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,310
+DILSHOD: Kecha soat o'n bir qirqda yotay deb turgandim... va birdan esladim: loyiha ishi ertaga topshirilishi kerak edi!
+
+2
+00:00:05,310 --> 00:00:07,020
+DIKTOR: Keyin nima bo'ldi? Like bosib turing!
+
+3
+00:00:07,020 --> 00:00:10,280
+DILSHOD: Vaqt yo'q! Telefonni oldim, Tadris ey-ay botini ochdim.
+
+4
+00:00:10,280 --> 00:00:14,320
+DIKTOR: Mavzuni yozasiz, rejani tasdiqlaysiz, uch daqiqada loyiha ishi tayyor. Birinchisi bepul!
+
+5
+00:00:14,720 --> 00:00:16,380
+USTOZ: Dilshod, eng zo'ri seniki!
+
+6
+00:00:16,380 --> 00:00:22,850
+DIKTOR: Botda loyiha ishini besh tilda yasaysiz: o'zbek, yangi lotin, qoraqalpoq, rus va ingliz! Bot ssilkasi profil shapkasida.
