@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:04,270
+DIKTOR: Otabek taqdimotni keyingi haftaga deb o'ylagan edi. Bemalol choy ichib o'tiribdi.
+
+2
+00:00:04,270 --> 00:00:08,310
+DIKTOR: Ustoz ro'yxatni o'qidi: bugun birinchi bo'lib... Otabek!
+
+3
+00:00:08,310 --> 00:00:09,140
+OTABEK: Bugun?! Menda hech narsa yo'q-ku...
+
+4
+00:00:09,140 --> 00:00:13,530
+DIKTOR: Shoshmang! Like bosib turing, buning yechimi bor! Izohda «bot» deb yozing!
+
+5
+00:00:13,530 --> 00:00:19,330
+DIKTOR: Tanaffusda Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada slaydlar tayyor! Birinchi slayd esa tekin.
+
+6
+00:00:19,330 --> 00:00:23,870
+DIKTOR: O'n besh daqiqadan keyin Otabek ishonch bilan chiqdi... va ustoz bosh irg'itdi.
+
+7
+00:00:23,870 --> 00:00:31,410
+DIKTOR: Hammasini oxiriga qoldiradigan do'stingizga jo'nating! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
