@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:08,400
+SANJAR: Sinfda hamma meni eng dangasa deydi. Loyiha ishini doim oxirgi bo'lib topshirardim... Lekin bu safar boshqacha bo'ldi.
+
+2
+00:00:08,400 --> 00:00:10,100
+USTOZ: Birinchi bo'lib... Sanjar topshirdi?!
+
+3
+00:00:10,500 --> 00:00:13,010
+KAMRON: Sanjar?! U-ku doim oxirgi edi!
+
+4
+00:00:13,010 --> 00:00:15,390
+DIKTOR: Qanday qilib? Like bosib turing!
+
+5
+00:00:15,790 --> 00:00:18,760
+SANJAR: Sirim oddiy: Tadris ey-ay boti.
+
+6
+00:00:18,760 --> 00:00:24,620
+DIKTOR: Mavzuni yozasiz, rejani o'zingiz tasdiqlaysiz, uch daqiqada tayyor loyiha ishi. Birinchisi bepul!
+
+7
+00:00:24,620 --> 00:00:27,690
+SANJAR: Dangasalik emas, bu aqllilik!
+
+8
+00:00:27,690 --> 00:00:30,070
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
