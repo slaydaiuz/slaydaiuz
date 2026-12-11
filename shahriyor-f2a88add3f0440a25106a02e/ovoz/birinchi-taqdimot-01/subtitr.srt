@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,690
+DIKTOR: Diyor birinchi kurs. Hayotida hech qachon slayd qilmagan.
+
+2
+00:00:03,690 --> 00:00:07,170
+DIKTOR: Dushanba kuni ustoz aytdi: ertaga har biringiz taqdimot qilasiz!
+
+3
+00:00:07,170 --> 00:00:10,850
+DIYOR: Men qanday qilaman?.. Hamma ustimdan kuladi-ku...
+
+4
+00:00:10,850 --> 00:00:15,450
+DIKTOR: Shoshmang! Like bosib turing, buning yechimi bor! Izohda «bot» deb yozing!
+
+5
+00:00:15,450 --> 00:00:22,710
+DIKTOR: Diyor Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada chiroyli slaydlar tayyor! Birinchi taqdimot esa tekin.
+
+6
+00:00:22,710 --> 00:00:26,850
+DIKTOR: Ertasi kuni qo'llari titrab chiqdi... lekin butun guruh qarsak chaldi.
+
+7
+00:00:26,850 --> 00:00:33,260
+DIKTOR: Birinchi kursdagi ukangizga jo'nating! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
