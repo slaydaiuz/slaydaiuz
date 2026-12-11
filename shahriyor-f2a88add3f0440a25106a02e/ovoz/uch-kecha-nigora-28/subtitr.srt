@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:04,730
+NIGORA: Loyiha ishimni uch kecha uxlamay, qo'lda yozib chiqdim. Dugonam Sevara esa...
+
+2
+00:00:04,730 --> 00:00:06,830
+DIKTOR: Sevara nima qildi? Like bosib turing!
+
+3
+00:00:06,830 --> 00:00:10,210
+NIGORA: U choy ichib o'tirib, Tadris ey-ay botiga mavzuni yozdi.
+
+4
+00:00:10,210 --> 00:00:15,770
+DIKTOR: Mavzu, sinf va tilni tanlaysiz, rejani tasdiqlaysiz, uch daqiqada loyiha ishi tayyor. Birinchisi bepul!
+
+5
+00:00:16,170 --> 00:00:17,860
+USTOZ: Ikkovingizga ham besh!
+
+6
+00:00:17,860 --> 00:00:22,730
+NIGORA: Uch kecha... va besh? Keyingisini men ham botda qilaman!
+
+7
+00:00:23,130 --> 00:00:24,640
+DIKTOR: Bot ssilkasi profil shapkasida.
