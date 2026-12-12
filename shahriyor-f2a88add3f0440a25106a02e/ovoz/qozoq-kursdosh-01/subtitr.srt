@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,690
+ARUZHAN: Men Qozog'istondan o'qishga kelganman. O'zbekchani hali yaxshi tushunmayman.
+
+2
+00:00:03,690 --> 00:00:08,220
+ARUZHAN: Har testda oxirgi o'rin... Bir kecha onamga yozdim: «Uyga qaytaman.»
+
+3
+00:00:08,220 --> 00:00:12,600
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor! Izohga «bot» deb yozing!
+
+4
+00:00:12,600 --> 00:00:17,880
+ARUZHAN: Ertasi kuni ustoz Tadris ey-ayda o'sha mavzudan testni qozoq tilida ham tuzdi. Yarim daqiqada!
+
+5
+00:00:18,280 --> 00:00:21,850
+USTOZ: Aruzhan, bu test sen uchun. O'z tilingda yech!
+
+6
+00:00:21,850 --> 00:00:25,680
+ARUZHAN: To'qqiz o'ndan! Onamga yana yozdim: «Qolaman.»
+
+7
+00:00:26,080 --> 00:00:31,500
+DIKTOR: Turli tilli guruhga dars beradigan ustozga yuboring! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
