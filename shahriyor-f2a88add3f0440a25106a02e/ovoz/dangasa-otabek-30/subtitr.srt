@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:05,590
+OTABEK: Sinfda meni hamma eng dangasa deydi. Lekin o'sha kuni loyiha ishini BIRINCHI bo'lib men topshirdim.
+
+2
+00:00:05,590 --> 00:00:07,580
+USTOZ: Otabek... birinchi?!
+
+3
+00:00:07,980 --> 00:00:11,020
+DIKTOR: Butun sinf hayron! Siri oxirida, like bosib turing!
+
+4
+00:00:11,020 --> 00:00:15,950
+OTABEK: Tanaffusda hamma meni o'rab oldi. Men sekin pichirladim:
+
+5
+00:00:15,950 --> 00:00:18,540
+OTABEK: Tadris ey-ay boti...
+
+6
+00:00:18,540 --> 00:00:25,430
+DIKTOR: Shu zahoti butun sinf telefonini oldi! Mavzu, sinf va tilni tanlaysiz, rejani tasdiqlaysiz, uch daqiqada loyiha ishi tayyor. Birinchisi bepul!
+
+7
+00:00:25,430 --> 00:00:28,980
+OTABEK: Endi butun sinfimiz... dangasa!
+
+8
+00:00:28,980 --> 00:00:31,680
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
