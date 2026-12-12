@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:05,760
+MARYAM: Kechasi dugonalarim bilan kulib o'tirgandik... birdan telefonimga SMS keldi. Ilmiy rahbarimdan.
+
+2
+00:00:05,760 --> 00:00:08,820
+DIKTOR: Maryam, kurs ishingizni ertaga topshirasiz.
+
+3
+00:00:08,820 --> 00:00:13,730
+MARYAM: Soat o'n ikki bo'lsa... Men uni qayerdan yasayman? Kim menga yordam beradi?!
+
+4
+00:00:13,730 --> 00:00:17,970
+DIKTOR: Shoshmang! Buning yechimi bor! Like bosib turing va izohga «bot» deb yozing!
+
+5
+00:00:18,370 --> 00:00:20,300
+DILNOZA: Maryam, Tadris ey-ayni och!
+
+6
+00:00:20,300 --> 00:00:24,120
+MARYAM: Ikki daqiqada kurs ishim tayyor bo'ldi! Ertasi kuni topshirdim.
+
+7
+00:00:24,520 --> 00:00:27,810
+DIKTOR: Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
