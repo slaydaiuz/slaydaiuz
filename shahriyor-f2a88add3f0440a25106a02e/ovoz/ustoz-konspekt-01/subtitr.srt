@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,850
+NODIRA: Uch yil oxirgi partada o'tirdim. Guruhda ismimni ham bilishmasdi.
+
+2
+00:00:03,850 --> 00:00:09,380
+NODIRA: Bir kuni ustoz to'g'ri partamga kelib, daftarimni oldi... Yuragim to'xtab qoldi.
+
+3
+00:00:09,380 --> 00:00:14,310
+DIKTOR: Shoshmang! Like bosib turing, bu yaxshi hikoya! Izohga «bot» deb yozing!
+
+4
+00:00:14,310 --> 00:00:21,490
+NODIRA: Ustoz daftarimni suratga olib, Tadris ey-ayga yukladi. O'ttiz soniyada yigirmata savol, aynan mening konspektimdan!
+
+5
+00:00:21,890 --> 00:00:25,320
+USTOZ: Bugungi test Nodiraning konspektidan. Havola guruhda!
+
+6
+00:00:25,320 --> 00:00:28,200
+NODIRA: Butun guruh men yozgan konspektdan test yechdi.
+
+7
+00:00:28,600 --> 00:00:33,010
+DIKTOR: O'qituvchi tanishingizga yuboring! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
