@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:03,260
+USTOZ: Keyingi haftaga o'n besh betlik mustaqil ish tayyorlab kelasizlar.
+
+2
+00:00:03,260 --> 00:00:04,440
+JAVOHIR: Xo'p, ustoz!
+
+3
+00:00:04,440 --> 00:00:09,550
+JAVOHIR: Birinchi sahifaga nima yozaman? Rejani qanday tuzaman? Qaysi manbalardan? Taqdimot-chi?!
+
+4
+00:00:09,950 --> 00:00:12,560
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor!
+
+5
+00:00:12,560 --> 00:00:19,770
+JAVOHIR: Tadris ey-ayga mavzuni yozdim, o'n besh betni tanladim. Reja, kirish, boblar, adabiyotlar: bir-ikki daqiqada tayyor. Taqdimotini ham qildim!
+
+6
+00:00:19,770 --> 00:00:26,220
+DIKTOR: Savollar bilan vaqtingiz ketmasin! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
