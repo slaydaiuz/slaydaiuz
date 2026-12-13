@@ -1,0 +1,35 @@
+﻿1
+00:00:00,000 --> 00:00:04,130
+ASADBEK: Sinfimizdagi a'lochi qiz Mohira bir kuni menga kulib qaradi va dedi:
+
+2
+00:00:04,130 --> 00:00:07,280
+MOHIRA: Sen hech qachon loyiha ishini birinchi topshirolmaysan!
+
+3
+00:00:07,680 --> 00:00:11,670
+DIKTOR: Bahs boshlandi! Kim yutdi? Like bosib turing, oxiri qiziq!
+
+4
+00:00:11,670 --> 00:00:14,630
+ASADBEK: O'sha kechasi Tadris ey-ay botini ochdim.
+
+5
+00:00:14,630 --> 00:00:20,960
+DIKTOR: Mavzu, sinf va tilni tanlaysiz, rejani tasdiqlaysiz, ikki daqiqada loyiha ishi tayyor. Birinchisi bepul!
+
+6
+00:00:21,360 --> 00:00:24,980
+USTOZ: Asadbek, bugun birinchi bo'lib sen topshirding! Barakalla!
+
+7
+00:00:24,980 --> 00:00:26,050
+MOHIRA: Qanday qilib?!
+
+8
+00:00:26,450 --> 00:00:28,330
+ASADBEK: Bahsni yutdim, Mohira!
+
+9
+00:00:28,330 --> 00:00:32,310
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
