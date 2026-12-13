@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:07,180
+JAVOHIR: Bugun ertalab avtobusda maktabga ketayotgandim... va birdan esladim: loyiha ishi BUGUN topshiriladi!
+
+2
+00:00:07,180 --> 00:00:10,350
+DIKTOR: U ulgurdimi? Like bosib turing, oxiri qiziq!
+
+3
+00:00:10,350 --> 00:00:15,370
+JAVOHIR: Bekatgacha o'n besh daqiqa bor edi. Telefonni oldim, Tadris ey-ay botini ochdim.
+
+4
+00:00:15,370 --> 00:00:22,020
+DIKTOR: Mavzu, sinf va tilni tanlaysiz, rejani tasdiqlaysiz, uch daqiqada loyiha ishi tayyor. Birinchisi bepul!
+
+5
+00:00:22,020 --> 00:00:26,140
+JAVOHIR: Bekatga yetganimda loyiham allaqachon tayyor edi!
+
+6
+00:00:26,540 --> 00:00:28,470
+USTOZ: Javohir, juda chiroyli ish!
+
+7
+00:00:28,470 --> 00:00:30,950
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
