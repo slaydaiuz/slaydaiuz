@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,300
+DIKTOR: Bu voqea deyarli har bir talabaning boshidan o'tgan.
+
+2
+00:00:03,300 --> 00:00:05,190
+DAVLATYOR: Nimadan boshlayman o'zi?!
+
+3
+00:00:05,190 --> 00:00:07,800
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor!
+
+4
+00:00:07,800 --> 00:00:11,380
+DAVLATYOR: Mavzuni yozdim, reja tuzildi, kurs ishi tayyor. Endi o'zim tekshirib, tahrir qilaman.
+
+5
+00:00:11,380 --> 00:00:19,270
+DIKTOR: Keyingi safar deadline sizni hayratda qoldirmasin! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
