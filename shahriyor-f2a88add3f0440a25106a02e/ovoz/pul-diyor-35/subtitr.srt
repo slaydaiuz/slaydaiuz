@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:04,260
+DIYOR: Kecha tanaffusda sinfdoshim Kamron oldimga keldi-da, sekin shivirladi...
+
+2
+00:00:04,260 --> 00:00:07,010
+KAMRON: Ellik ming bersang, loyihangni yozib beraman!
+
+3
+00:00:07,410 --> 00:00:10,390
+DIKTOR: Pul berdimi? Like bosib turing, oxiri qiziq!
+
+4
+00:00:10,390 --> 00:00:14,310
+DIYOR: Men esa hamyonni emas, Tadris ey-ay botini ochdim.
+
+5
+00:00:14,310 --> 00:00:21,380
+DIKTOR: Mavzu, sinf va tilni tanlaysiz, rejani tasdiqlaysiz, ikki daqiqada loyiha ishi tayyor. Birinchisi BEPUL!
+
+6
+00:00:21,780 --> 00:00:24,280
+KAMRON: Nima?! Tayyor bo'ldimi? Ellik ming-chi?
+
+7
+00:00:24,280 --> 00:00:26,830
+DIYOR: Ellik mingga o'zimga shaurma olaman!
+
+8
+00:00:27,230 --> 00:00:29,630
+DIKTOR: Bot ssilkasi profil shapkasida, hoziroq o'ting!
