@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:02,900
+JAVOHIR: Taqdimotga besh daqiqa qoldi. Noutbuk: ikki foiz... va o'chdi!
+
+2
+00:00:02,900 --> 00:00:04,060
+JAVOHIR: Slaydlarim ichida qoldi!
+
+3
+00:00:04,060 --> 00:00:05,900
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor!
+
+4
+00:00:05,900 --> 00:00:15,310
+JAVOHIR: Telefondan Tadris ey-ayga mavzuni yozdim. Ikki-to'rt daqiqada tayyor prezentatsiya botga keldi. Kursdoshimning noutbukidan ochdim, chiqdim!
+
+5
+00:00:15,310 --> 00:00:20,460
+DIKTOR: Zaryad tugasa ham, taqdimot tugamaydi! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
