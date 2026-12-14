@@ -1,0 +1,19 @@
+﻿1
+00:00:00,000 --> 00:00:03,690
+JAVOHIR: Guruhimizdagi eng dangasa bola kurs ishini hammadan oldin topshirdi!
+
+2
+00:00:03,690 --> 00:00:07,260
+JAVOHIR: Biz ikki haftadan beri kutubxonadamiz. U esa kecha ham uxlagan edi.
+
+3
+00:00:07,260 --> 00:00:09,810
+DIKTOR: Shoshmang! Like bosib turing, sirini aytamiz!
+
+4
+00:00:10,210 --> 00:00:16,830
+DANGASABEK: Sirmi? Tadris ey-ayga mavzuni yozdim, reja tuzildi, kurs ishi tayyor bo'ldi. Keyin o'zim o'qib chiqdim, xolos.
+
+5
+00:00:16,830 --> 00:00:21,770
+DIKTOR: Endi sir emas! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
