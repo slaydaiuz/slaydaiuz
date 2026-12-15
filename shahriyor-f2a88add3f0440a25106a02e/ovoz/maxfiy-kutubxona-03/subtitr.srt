@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,600
+QOROVUL: O'ttiz yildan beri qorovulman. Kecha soat uchda kutubxonada chiroq yonib turgan ekan...
+
+2
+00:00:05,600 --> 00:00:09,710
+MADINA: Aka, ertaga kurs ishi topshiramiz, men hali kirishni ham yozmadim.
+
+3
+00:00:10,110 --> 00:00:14,820
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor! Izohga bot deb yozing!
+
+4
+00:00:14,820 --> 00:00:23,330
+QOROVUL: Men unga nevaramning sirini aytdim: Tadris ey-ay. Mavzuni yozdi, o'n daqiqada uch bobli kurs ishi tayyor bo'ldi.
+
+5
+00:00:23,330 --> 00:00:24,230
+QOROVUL: Ertalab o'sha qiz menga choy olib keldi.
+
+6
+00:00:24,230 --> 00:00:32,010
+DIKTOR: Kechasi o'tirgan kursdoshingizga yuboring! Bot ssilkasi profilimiz shapkasida. Obuna bo'lishni unutmang!
