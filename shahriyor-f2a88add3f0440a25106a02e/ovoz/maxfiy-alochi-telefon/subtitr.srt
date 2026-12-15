@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:04,630
+JASUR: A'lochimiz menga telefonini berdi va pichirladi: faqat hech kimga ko'rsatma.
+
+2
+00:00:04,630 --> 00:00:09,080
+JASUR: Ertaga o'n besh slaydlik taqdimot, menda esa birinchi slayd ham yo'q edi.
+
+3
+00:00:09,080 --> 00:00:13,160
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor! Izohga bot deb yozing!
+
+4
+00:00:13,560 --> 00:00:20,720
+MAFTUNA: Mening sirim: Tadris ey-ay. Mavzuni yoz, ikki-to'rt daqiqada tayyor prezentatsiya botga keladi.
+
+5
+00:00:20,720 --> 00:00:25,120
+JASUR: Ertasi kuni guruh menga qarab qoldi: sen ham a'lochimisan?!
+
+6
+00:00:25,520 --> 00:00:30,320
+DIKTOR: Sir sizga ham yetib keldi! Bot ssilkasi profilimiz shapkasida. Obuna bo'lishni unutmang!
