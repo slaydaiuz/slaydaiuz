@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:04,920
+DIKTOR: Har guruhda bitta ko'rinmas talaba bor: semestr bo'yi darsda bir marta ham ko'rinmaydi.
+
+2
+00:00:04,920 --> 00:00:08,800
+DIKTOR: Sessiya keldi. Hamma: «Bu safar Temur yiqiladi», dedi.
+
+3
+00:00:08,800 --> 00:00:13,030
+TEMUR: Ertaga kurs ishi topshirish... menda mavzudan boshqa hech narsa yo'q.
+
+4
+00:00:13,030 --> 00:00:15,500
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor! Izohga bot deb yozing!
+
+5
+00:00:15,500 --> 00:00:21,170
+TEMUR: Tadris ey-ayga mavzuni yozdim: titul, reja, uch bob tayyor! Tong otguncha o'qib chiqdim.
+
+6
+00:00:21,170 --> 00:00:27,980
+DIKTOR: Ertalab ko'rinmas talaba birinchi bo'lib topshirdi va ustozning savollariga ham javob berdi!
+
+7
+00:00:27,980 --> 00:00:32,390
+DIKTOR: Guruhingizdagi ko'rinmas talabaga yuboring! Bot ssilkasi profilimiz shapkasida. Obuna bo'lishni unutmang!
