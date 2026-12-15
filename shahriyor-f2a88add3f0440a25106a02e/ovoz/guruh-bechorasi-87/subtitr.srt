@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:05,270
+DIKTOR: Har guruhda bitta bechora bor: guruhli taqdimotda besh kishining slaydini bir o'zi qiladi.
+
+2
+00:00:05,270 --> 00:00:08,450
+SARDOR: Nodira, o'zing qilib qo'ya qol, sen chiroyli qilasan-ku!
+
+3
+00:00:08,850 --> 00:00:11,490
+NODIRA: Soat ikki... yigirma slayd, men esa bir o'zim.
+
+4
+00:00:11,490 --> 00:00:16,410
+DIKTOR: Shoshmang! Like bosib turing, yechimi bor! Izohga bot deb yozing!
+
+5
+00:00:16,410 --> 00:00:23,400
+NODIRA: Tadris ey-ayga mavzuni yozdim. Ikki-to'rt daqiqada yigirma slayd tayyor! Birinchi slayd tekin. Keyin bemalol uxladim.
+
+6
+00:00:23,400 --> 00:00:25,440
+DIKTOR: Ertasi kuni guruhdagi eng tetik odam Nodira edi!
+
+7
+00:00:25,440 --> 00:00:32,800
+DIKTOR: Guruhingizdagi bechoraga yuboring! Bot ssilkasi profilimiz shapkasida. Obuna bo'lishni unutmang!
