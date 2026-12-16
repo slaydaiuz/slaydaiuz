@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:04,730
+AZIZ: Pss... bir hafta gripp bo'lib yotdim. Keyin ustozim qo'ng'iroq qildi...
+
+2
+00:00:04,730 --> 00:00:08,080
+USTOZ: Aziz, loyiha ishing ertaga kerak!
+
+3
+00:00:08,480 --> 00:00:11,010
+DIKTOR: Aziz nima qildi? Like bosing, ko'rasiz!
+
+4
+00:00:11,010 --> 00:00:20,100
+DIKTOR: U ko'rpadan chiqmay Tadris ey-ay botini ochdi: mavzu, sinf, til, reja. Ikki daqiqada loyiha ishi tayyor! Birinchisi bepul.
+
+5
+00:00:20,100 --> 00:00:23,680
+USTOZ: Kasal bo'lsang ham birinchi topshirding-a! Tezroq tuzal!
+
+6
+00:00:24,080 --> 00:00:27,420
+AZIZ: Loyiha tuzaldi, endi navbat menda!
+
+7
+00:00:27,420 --> 00:00:29,780
+DIKTOR: Bot ssilkasi profildagi ssilkada!
