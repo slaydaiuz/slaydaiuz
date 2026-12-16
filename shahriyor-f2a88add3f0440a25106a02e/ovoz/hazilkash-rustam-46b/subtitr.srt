@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:03,610
+DIKTOR: Har bitta sinfda bitta hazilkash bo'ladi. Uning gapiga hech kim ishonmaydi.
+
+2
+00:00:03,610 --> 00:00:06,870
+DIKTOR: Bu safar ishonishdimi? Like bosing!
+
+3
+00:00:06,870 --> 00:00:07,540
+USTOZ: Loyiha ishi ertaga!
+
+4
+00:00:07,940 --> 00:00:10,080
+RUSTAM: Ustoz, meniki allaqachon tayyor!
+
+5
+00:00:10,080 --> 00:00:16,340
+DIKTOR: Hamma kuldi. Rustam esa tanaffusda Tadris ey-ay botini ochgan edi: mavzu, sinf, til, reja. Ikki daqiqada tayyor!
+
+6
+00:00:16,740 --> 00:00:18,280
+USTOZ: Rostdan ham tayyor ekan!
+
+7
+00:00:18,280 --> 00:00:21,040
+RUSTAM: Men hazil qilmagandim!
+
+8
+00:00:21,440 --> 00:00:23,180
+DIKTOR: Bot ssilkasi profildagi ssilkada!
