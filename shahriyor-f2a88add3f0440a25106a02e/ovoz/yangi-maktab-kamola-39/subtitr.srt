@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:05,860
+KAMOLA: Pss... yangi maktabdagi birinchi kunim edi. Ustoz kirdi-yu, darrov loyiha ishi berdi!
+
+2
+00:00:05,860 --> 00:00:09,010
+DIKTOR: Kamola nima qilganini ko'rmoqchimisiz? Like bosing!
+
+3
+00:00:09,010 --> 00:00:11,780
+KAMOLA: Hech kimni tanimayman, kimdan so'rayman?
+
+4
+00:00:11,780 --> 00:00:18,860
+DIKTOR: Uyda Tadris ey-ay botini ochdi: mavzu, sinf, til, reja. Ikki daqiqada loyiha ishi tayyor! Birinchisi bepul.
+
+5
+00:00:19,260 --> 00:00:22,990
+USTOZ: Yangi o'quvchimiz birinchi bo'lib topshirdi! Barakalla!
+
+6
+00:00:22,990 --> 00:00:26,290
+KAMOLA: Endi butun sinf men bilan do'st bo'lmoqchi!
+
+7
+00:00:26,690 --> 00:00:28,550
+DIKTOR: Bot ssilkasi profildagi ssilkada!
