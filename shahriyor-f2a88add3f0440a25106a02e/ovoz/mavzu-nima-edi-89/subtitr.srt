@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,280
+DIKTOR: Har guruhda bitta shunaqa qiz bor: soat o'n birda guruh chatiga yozadi...
+
+2
+00:00:03,280 --> 00:00:06,760
+SEVARA: Qizlar, mustaqil ish mavzusi nima edi o'zi?
+
+3
+00:00:06,760 --> 00:00:08,530
+DIKTOR: Like bosing, oxirida kulasiz!
+
+4
+00:00:08,530 --> 00:00:12,110
+DIKTOR: Topshirish ertaga ertalab sakkizda. Chatda esa hamma uxlab qolgan.
+
+5
+00:00:12,110 --> 00:00:19,090
+SEVARA: Mavzular ro'yxatini kanaldan topdim va Tadris ey-ayga yozdim: o'n bet, rejani o'zim tuzdim. Bir necha daqiqada tayyor!
+
+6
+00:00:19,090 --> 00:00:24,740
+DIKTOR: Ertalab birinchi bo'lib aynan u topshirdi. Endi chatda hamma mavzuni undan so'raydi!
+
+7
+00:00:24,740 --> 00:00:29,440
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
