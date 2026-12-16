@@ -1,0 +1,9 @@
+TIMELINE  (jami: 00:24.29)
+
+00:00.00 - 00:04.97 | NODIR | whispering, tired | Pss... har guruhda bitta sardor bo'ladi. Hamma ish uning bo'ynida. Bu menman.
+00:04.97 - 00:07.49 | DIKTOR | intriguing, quick | Qanday qutulganini bilmoqchimisiz? Like bosing!
+00:07.89 - 00:10.74 | USTOZ | strict | Nodir, ertaga yigirma beshta loyiha ishini yig'ib kelasan!
+00:10.74 - 00:13.41 | NODIR | panicked | Chatda hech kim javob bermaydi. Men bitta ssilka tashladim.
+00:13.81 - 00:19.80 | DIKTOR | energetic | Tadris ey-ay bot: mavzu, sinf, til, reja. Ikki daqiqada loyiha ishi tayyor! Birinchisi bepul.
+00:19.80 - 00:22.57 | NODIR | proud, happy | Ertalab stolda yigirma beshta papka turardi!
+00:22.57 - 00:24.29 | DIKTOR | urgent friendly | Bot ssilkasi profildagi ssilkada!
