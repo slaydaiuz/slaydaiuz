@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:03,190
+DIKTOR: Har guruhda bitta shunaqa bola bor: ustoz gapirsa, u uxlaydi.
+
+2
+00:00:03,190 --> 00:00:05,050
+DIKTOR: Like bosing, oxirida kulasiz!
+
+3
+00:00:05,050 --> 00:00:11,610
+DIKTOR: Bugun uyg'onsa, doskada yozuv: sessiya oldidan oxirgi taqdimot ertaga, birinchi bo'lib Dilshod.
+
+4
+00:00:11,610 --> 00:00:18,590
+DILSHOD: Tadris ey-ayga mavzuni yozdim: ikki-to'rt daqiqada o'n besh slayd tayyor! Kechasi o'qib, gapirishni mashq qildim.
+
+5
+00:00:18,590 --> 00:00:26,170
+DIKTOR: Ertasi kuni u zo'r gapirdi. Oxirgi slaydda esa: «E'tiboringiz uchun rahmat! Endi men uxlasam bo'ladimi?»
+
+6
+00:00:26,170 --> 00:00:31,160
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
