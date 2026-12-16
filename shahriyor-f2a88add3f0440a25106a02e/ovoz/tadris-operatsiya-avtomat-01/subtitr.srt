@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,080
+DIKTOR: Maxfiy operatsiya. Nomi: «Avtomat». Shart: uch kunda o'n ikkita mustaqil ish.
+
+2
+00:00:05,080 --> 00:00:06,170
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:06,170 --> 00:00:12,130
+ZARINA: Birinchi kecha bittasini ham yozolmadim. Qolgan vaqt: qirq sakkiz soat.
+
+4
+00:00:12,130 --> 00:00:19,980
+ZARINA: Keyin Tadris ey-ayni topdim: har biriga mavzu yozdim, o'n bet, rejani o'zim tuzdim. Fayl bir-ikki daqiqada keldi, kechasi o'qib chiqdim.
+
+5
+00:00:19,980 --> 00:00:23,690
+DIKTOR: Uchinchi kuni papkada o'n ikkita fayl. Operatsiya bajarildi: avtomat!
+
+6
+00:00:23,690 --> 00:00:29,040
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
