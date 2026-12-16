@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:04,520
+OTABEK: Pss... har guruhda bitta "ertaga qilaman" deydigan bo'ladi. U menman.
+
+2
+00:00:04,520 --> 00:00:07,710
+DIKTOR: Uch hafta "ertaga" dedi. Oxiri qiziq, like bosing!
+
+3
+00:00:07,710 --> 00:00:11,040
+OTABEK: Topshirishga bir kecha qoldi. Hech narsa yozmaganman!
+
+4
+00:00:11,040 --> 00:00:16,970
+DIKTOR: U Tadris ey-ay botini ochdi: mavzu, sinf, til, reja. Ikki daqiqada loyiha ishi tayyor!
+
+5
+00:00:17,370 --> 00:00:20,560
+USTOZ: Otabek, vaqtida topshirding? Rahmat!
+
+6
+00:00:20,560 --> 00:00:24,340
+OTABEK: Endi "ertaga" demayman. Bugunoq qilaman!
+
+7
+00:00:24,740 --> 00:00:26,600
+DIKTOR: Bot ssilkasi profildagi ssilkada!
