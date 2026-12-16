@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:03,970
+SHERZOD: Pss... har bitta sinfda bitta sotaqozi bo'ladi. Bizda bu Anvar.
+
+2
+00:00:03,970 --> 00:00:06,510
+DIKTOR: U nima qilganini bilmoqchimisiz? Like bosing!
+
+3
+00:00:06,910 --> 00:00:10,280
+ANVAR: Ustoz, ertaga loyiha ishi bor edi-ku, so'ramadingiz!
+
+4
+00:00:10,280 --> 00:00:17,900
+SHERZOD: Butun sinf menga qaradi. Men sinf chatiga Tadris ey-ay botini tashladim: mavzu, sinf, til, reja. Ikki daqiqada tayyor!
+
+5
+00:00:18,300 --> 00:00:22,660
+USTOZ: Bugun hamma topshirdi? Barakalla!
+
+6
+00:00:22,660 --> 00:00:26,150
+SHERZOD: Bu safar sotaqozi ham foyda qildi.
+
+7
+00:00:26,550 --> 00:00:28,410
+DIKTOR: Bot ssilkasi profildagi ssilkada!
