@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:04,160
+DIKTOR: Tun. Yotoqxona. Bu yerda noyob tur yashaydi: tungi talaba.
+
+2
+00:00:04,160 --> 00:00:07,050
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:07,050 --> 00:00:13,650
+DIKTOR: U kunduzi uxlaydi, kechasi ovga chiqadi. Bugungi o'ljasi: ertalabgacha uchta mustaqil ish.
+
+4
+00:00:13,650 --> 00:00:23,210
+DIKTOR: Ammo bu safar u Tadris ey-ayga mavzuni yozdi, rejani o'zi tuzdi. Bir necha daqiqada fayl tayyor. O'qib chiqdi va...
+
+5
+00:00:23,210 --> 00:00:27,220
+DIKTOR: Tarixda birinchi marta bu tur kechasi uxladi.
+
+6
+00:00:27,220 --> 00:00:33,650
+DIKTOR: Botni olish uchun izohda BOT deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
