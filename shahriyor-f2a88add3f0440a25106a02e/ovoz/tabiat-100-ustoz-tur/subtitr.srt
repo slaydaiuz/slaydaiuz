@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:03,700
+DIKTOR: Bu tur universitetning eng tajribali vakili: ustoz.
+
+2
+00:00:03,700 --> 00:00:07,720
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:07,720 --> 00:00:15,000
+DIKTOR: Har hafta kechqurunlari u o'tilgan mavzuga o'ttizta test savolini qo'lda tuzadi. Soat — yarim tun.
+
+4
+00:00:15,000 --> 00:00:22,130
+DIKTOR: Bu hafta u Tadris ey-ayda Test bo'limiga mavzuni yozdi. Savollarni ko'rib chiqdi, keraklisini qoldirdi.
+
+5
+00:00:22,130 --> 00:00:29,690
+DIKTOR: Ertalab guruh testni yechdi. Ustoz esa birinchi marta kechqurun dam oldi.
+
+6
+00:00:29,690 --> 00:00:35,220
+DIKTOR: Botni olish uchun izohda BOT deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
