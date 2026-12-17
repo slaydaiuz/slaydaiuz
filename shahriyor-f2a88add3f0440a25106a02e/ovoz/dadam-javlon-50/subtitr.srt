@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:02,580
+JAVLON: Dadam ishdan kelib, eshikdan kirmasdan so'radi:
+
+2
+00:00:02,580 --> 00:00:03,960
+DADA: Loyiha ishing qani?
+
+3
+00:00:04,360 --> 00:00:06,040
+DIKTOR: Javlon nima qildi? Like bosing!
+
+4
+00:00:06,040 --> 00:00:11,630
+JAVLON: Hali boshlamagandim! Xonamga yugurdim, Tadris ey-ay botini ochdim: mavzu, sinf, til, reja.
+
+5
+00:00:11,630 --> 00:00:14,140
+DIKTOR: Ikki daqiqada loyiha ishi tayyor! Birinchisi bepul.
+
+6
+00:00:14,540 --> 00:00:18,810
+DADA: Hm... chiroyli chiqibdi! Kim yozdi?
+
+7
+00:00:18,810 --> 00:00:20,520
+JAVLON: Men... va bot!
+
+8
+00:00:20,920 --> 00:00:22,320
+DIKTOR: Bot ssilkasi profildagi ssilkada!
