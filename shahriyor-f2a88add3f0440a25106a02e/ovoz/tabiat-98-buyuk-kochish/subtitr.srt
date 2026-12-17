@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,710
+DIKTOR: Har yili dekabrda talabalar buyuk ko'chishni boshlaydi: yotoqxonadan kutubxonaga.
+
+2
+00:00:05,710 --> 00:00:08,550
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:08,550 --> 00:00:14,750
+DIKTOR: Bu yigit ham yo'lga chiqdi. Maqsad — kurs ishi. Ammo kutubxonada bo'sh joy qolmagan.
+
+4
+00:00:14,750 --> 00:00:23,990
+DIKTOR: U ortga qaytdi va Tadris ey-ayga mavzuni yozdi: reja, uch bob, adabiyotlar tayyor. Ikki kecha o'qib, o'ziga moslab chiqdi.
+
+5
+00:00:23,990 --> 00:00:27,700
+DIKTOR: Bu yil u ko'chmadi. Kurs ishi o'zi yetib keldi.
+
+6
+00:00:27,700 --> 00:00:32,990
+DIKTOR: Botni olish uchun izohda BOT deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
