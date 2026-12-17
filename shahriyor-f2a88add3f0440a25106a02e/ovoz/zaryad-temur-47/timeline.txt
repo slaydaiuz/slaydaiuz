@@ -1,0 +1,9 @@
+TIMELINE  (jami: 00:19.85)
+
+00:00.00 - 00:04.80 | TEMUR | panicked, fast | Telefonimda uch foiz zaryad qoldi. Darsga o'n daqiqa bor, loyiha ishim esa yo'q!
+00:04.80 - 00:08.09 | DIKTOR | intriguing, quick | Ulgurdimi? Like bosing!
+00:08.09 - 00:11.87 | TEMUR | tense, fast | Zaryadlovchi ham yo'q. Tadris ey-ay botini ochdim: mavzu, sinf, til, reja.
+00:11.87 - 00:13.18 | DIKTOR | energetic | Ikki daqiqada loyiha ishi tayyor! Birinchisi bepul.
+00:13.18 - 00:15.58 | TEMUR | relieved | Fayl saqlandi... va telefon o'chdi.
+00:15.98 - 00:18.06 | USTOZ | pleased, warm | Temur, ishing zo'r chiqibdi!
+00:18.06 - 00:19.85 | DIKTOR | urgent friendly | Bot ssilkasi profildagi ssilkada!
