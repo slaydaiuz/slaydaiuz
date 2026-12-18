@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:03,740
+AZIZA: Kecha butun kecha loyiha ishi yozdim. Ertalab ustoz sinfga kirdi...
+
+2
+00:00:03,740 --> 00:00:07,290
+USTOZ: Mavzular o'zgardi! Yangi mavzuda, tanaffusdan keyin topshirasizlar.
+
+3
+00:00:07,690 --> 00:00:09,500
+DIKTOR: Aziza ulgurdimi? Like bosing!
+
+4
+00:00:09,500 --> 00:00:15,740
+AZIZA: Tanaffus o'n daqiqa! Tadris ey-ay botini ochdim: yangi mavzu, sinf, til, reja.
+
+5
+00:00:15,740 --> 00:00:18,450
+DIKTOR: Ikki daqiqada loyiha ishi tayyor! Birinchisi bepul.
+
+6
+00:00:18,850 --> 00:00:21,870
+USTOZ: Aziza, yangi mavzuda birinchi bo'lib topshirding!
+
+7
+00:00:21,870 --> 00:00:24,080
+AZIZA: Faqat kechagi uyqumga achinaman.
+
+8
+00:00:24,480 --> 00:00:26,160
+DIKTOR: Bot ssilkasi profildagi shapkada!
