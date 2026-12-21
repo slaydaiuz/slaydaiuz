@@ -1,7 +1,0 @@
-TIMELINE  (jami: 00:21.77)
-
-00:00.00 - 00:03.69 | JAVOHIR | shocked, storytelling, quick | Guruhimizdagi eng dangasa bola kurs ishini hammadan oldin topshirdi!
-00:03.69 - 00:07.26 | JAVOHIR | suspicious, quick | Biz ikki haftadan beri kutubxonadamiz. U esa kecha ham uxlagan edi.
-00:07.26 - 00:09.81 | DIKTOR | confident, emphatic | Shoshmang! Like bosib turing, sirini aytamiz!
-00:10.21 - 00:16.83 | DANGASABEK | lazy, smug, relaxed, quick | Sirmi? Tadris ey-ayga mavzuni yozdim, reja tuzildi, kurs ishi tayyor bo'ldi. Keyin o'zim o'qib chiqdim, xolos.
-00:16.83 - 00:21.77 | DIKTOR | energetic, fast | Endi sir emas! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
