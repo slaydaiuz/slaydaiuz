@@ -1,9 +1,0 @@
-TIMELINE  (jami: 00:33.85)
-
-00:00.00 - 00:04.42 | USTOZ | storytelling, tired, quick | Ertalab uchta guruhga dars. Tushlikda qirqta daftar tekshiraman.
-00:04.42 - 00:09.52 | USTOZ | exhausted, quick | Kechqurun ertangi darsga test tuzaman. Uyga borsam, yana savollar...
-00:09.52 - 00:12.62 | QIZCHA | sad, quiet | Oyi, bugun ham men bilan o'ynamaysizmi?
-00:13.02 - 00:17.09 | DIKTOR | confident, hopeful, emphatic | Shoshmang! Like bosib turing, yechimi bor! Izohga «bot» deb yozing!
-00:17.09 - 00:24.61 | USTOZ | relieved, quick | Endi mavzuni Tadris ey-ayga yuklayman: yarim daqiqada yigirmata savol. Havolani guruhga tashlayman, natijalar o'zi keladi.
-00:24.61 - 00:26.12 | USTOZ | warm, happy | Kechqurun esa... qizim bilan o'ynayman.
-00:26.12 - 00:33.85 | DIKTOR | energetic, fast | Ustozning vaqti ham qadrli! Ustoz tanishingizga yuboring! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
