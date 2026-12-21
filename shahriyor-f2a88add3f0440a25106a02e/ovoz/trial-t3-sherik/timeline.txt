@@ -1,0 +1,8 @@
+TIMELINE  (jami: 00:31.74)
+
+00:00.00 - 00:05.06 | BEKZOD | panicked whisper | Taqdimotga o'n besh daqiqa qoldi. Slaydlar sherigimda... uning telefoni esa o'chiq.
+00:05.06 - 00:07.16 | DIKTOR | low, mysterious, quick | Like bosing, oxirida hayron qolasiz!
+00:07.16 - 00:13.19 | DIKTOR | dramatic, tense | O'n ikkinchi qo'ng'iroq. «Abonent tarmoqdan tashqarida.» Ustoz ro'yxatni o'qidi: ular keyingi.
+00:13.19 - 00:19.60 | DIKTOR | sharp, confident | Bekzod Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada o'n besh slayd tayyor. Birinchi slayd tekin.
+00:19.60 - 00:27.24 | DIKTOR | warm, slightly amused | U chiqib, taqdimotni bir o'zi oxirigacha gapirib berdi. Sherigi esa darsdan keyin keldi: «Uxlab qolibman.»
+00:27.24 - 00:31.74 | DIKTOR | energetic, friendly, fast | Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
