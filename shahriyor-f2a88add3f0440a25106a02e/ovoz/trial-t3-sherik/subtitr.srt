@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,060
+BEKZOD: Taqdimotga o'n besh daqiqa qoldi. Slaydlar sherigimda... uning telefoni esa o'chiq.
+
+2
+00:00:05,060 --> 00:00:07,160
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:07,160 --> 00:00:13,190
+DIKTOR: O'n ikkinchi qo'ng'iroq. «Abonent tarmoqdan tashqarida.» Ustoz ro'yxatni o'qidi: ular keyingi.
+
+4
+00:00:13,190 --> 00:00:19,600
+DIKTOR: Bekzod Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada o'n besh slayd tayyor. Birinchi slayd tekin.
+
+5
+00:00:19,600 --> 00:00:27,240
+DIKTOR: U chiqib, taqdimotni bir o'zi oxirigacha gapirib berdi. Sherigi esa darsdan keyin keldi: «Uxlab qolibman.»
+
+6
+00:00:27,240 --> 00:00:31,740
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
