@@ -1,7 +1,0 @@
-TIMELINE  (jami: 00:19.06)
-
-00:00.00 - 00:02.87 | DAVLATYOR | panicked whisper, fast | Himoyaga o'n daqiqa qoldi... Fleshka ochilmayapti!
-00:02.87 - 00:04.42 | DAVLATYOR | desperate | Kurs ishim shu ichida edi-ku!
-00:04.42 - 00:06.91 | DIKTOR | confident, emphatic | Shoshmang! Like bosib turing, yechimi bor!
-00:06.91 - 00:13.86 | DAVLATYOR | sudden relief, excited, quick | Esim qursin, kurs ishimni Tadris ey-ayda qilgandim! Fayl Telegramda, botda turibdi. Ochdim, yukladim, himoyaga kirdim!
-00:13.86 - 00:19.06 | DIKTOR | energetic, fast | Kurs ishingiz doim yoningizda! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
