@@ -1,0 +1,55 @@
+﻿1
+00:00:00,000 --> 00:00:06,840
+YUSUF: Ellik uchinchi kun. Dilnoza opaga reading javoblarimni ko'rsatdim. U bitta savol berdi.
+
+2
+00:00:06,840 --> 00:00:08,730
+DILNOZA: Matnni qanday o'qiding?
+
+3
+00:00:08,730 --> 00:00:16,930
+YUSUF: Har bir so'zini, boshidan oxirigacha. Uchta matn, oltmish daqiqa. Men esa birinchisiga o'ttiz daqiqa sarfladim.
+
+4
+00:00:16,930 --> 00:00:20,950
+DILNOZA: Reading'da hammasini o'qish shart emas. To'rtta qoida bor.
+
+5
+00:00:20,950 --> 00:00:27,050
+DILNOZA: Birinchi: avval savollarni o'qi, keyin matnni. Nimani qidirayotganingni bilasan.
+
+6
+00:00:27,050 --> 00:00:33,630
+DILNOZA: Ikkinchi: skimming. Ikki daqiqada har abzasning birinchi gapini o'qib, umumiy ma'noni tushun.
+
+7
+00:00:33,630 --> 00:00:40,210
+DILNOZA: Uchinchi: scanning. Ism, raqam va sanani ko'z bilan tez qidir, hamma gapni o'qima.
+
+8
+00:00:40,210 --> 00:00:47,070
+DILNOZA: To'rtinchi: har matnga yigirma daqiqa. Bitta savolda qotib qolsang, belgilab, keyingisiga o't.
+
+9
+00:00:47,470 --> 00:00:52,460
+JUMANAZAR: Men reading'da zo'rman. Har kuni inglizcha futbol yangiliklarini o'qiyman-da!
+
+10
+00:00:52,460 --> 00:00:57,990
+YUSUF: Shundan keyin har kuni taymer bilan bitta reading. Har matnga yigirma daqiqa, bir soniya ham ortiq emas.
+
+11
+00:00:57,990 --> 00:01:05,890
+YUSUF: Birinchi kuni yigirma bitta to'g'ri. Bir haftadan keyin yigirma sakkiz. Oltmish ikkinchi kuni o'ttiz ikki. Bu yetti yarim!
+
+12
+00:01:05,890 --> 00:01:08,930
+JUMANAZAR: Ana! Endi sen mendan ham o'zib ketding!
+
+13
+00:01:08,930 --> 00:01:11,770
+YUSUF: Lekin Dilnoza opa natijamga qarab, boshini chayqadi.
+
+14
+00:01:12,170 --> 00:01:16,680
+DILNOZA: Tezliging yaxshi, Yusuf. Lekin sakkiz uchun so'z boyliging yetmaydi.
