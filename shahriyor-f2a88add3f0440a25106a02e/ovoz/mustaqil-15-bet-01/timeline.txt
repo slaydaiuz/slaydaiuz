@@ -1,8 +1,0 @@
-TIMELINE  (jami: 00:26.22)
-
-00:00.00 - 00:03.26 | USTOZ | strict, calm, quick | Keyingi haftaga o'n besh betlik mustaqil ish tayyorlab kelasizlar.
-00:03.26 - 00:04.44 | JAVOHIR | cheerful, confident | Xo'p, ustoz!
-00:04.44 - 00:09.55 | JAVOHIR | panicked, confused, fast | Birinchi sahifaga nima yozaman? Rejani qanday tuzaman? Qaysi manbalardan? Taqdimot-chi?!
-00:09.95 - 00:12.56 | DIKTOR | confident, emphatic | Shoshmang! Like bosib turing, yechimi bor!
-00:12.56 - 00:19.77 | JAVOHIR | relieved, excited, quick | Tadris ey-ayga mavzuni yozdim, o'n besh betni tanladim. Reja, kirish, boblar, adabiyotlar: bir-ikki daqiqada tayyor. Taqdimotini ham qildim!
-00:19.77 - 00:26.22 | DIKTOR | energetic, fast | Savollar bilan vaqtingiz ketmasin! Bot ssilkasi profilimiz shapkasida turibdi. Obuna bo'lishni unutmang!
