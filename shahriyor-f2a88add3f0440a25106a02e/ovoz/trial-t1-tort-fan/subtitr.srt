@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:06,820
+ULUGBEK: Soat o'n bir. Ertaga to'rtta fandan mustaqil ish topshiraman... hali bittasini ham boshlamaganman.
+
+2
+00:00:06,820 --> 00:00:09,320
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:09,320 --> 00:00:14,130
+DIKTOR: Guruhdagilar bir haftadan beri yozardi. Ulug'bek esa «ulguraman» deb yurdi.
+
+4
+00:00:14,130 --> 00:00:19,110
+ULUGBEK: Iqtisod, falsafa, tarix, ekologiya... har biri o'n besh bet.
+
+5
+00:00:19,110 --> 00:00:27,920
+DIKTOR: U Tadris ey-ayga to'rtta mavzuni yozdi. Har biri bir-uch daqiqada Word fayl bo'lib keldi: reja, boblar, xulosa, adabiyotlar.
+
+6
+00:00:27,920 --> 00:00:33,520
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
