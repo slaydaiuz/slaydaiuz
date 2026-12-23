@@ -1,9 +1,0 @@
-TIMELINE  (jami: 00:29.99)
-
-00:00.00 - 00:06.00 | DIKTOR | playful, intriguing | Har guruhda bitta starostaning yordamchisi bor: hammaning kurs ishini yig'ib, ustozga o'zi olib boradi.
-00:06.00 - 00:07.83 | DIKTOR | playful, quick | Like bosing, oxirida hayron qolasiz!
-00:07.83 - 00:12.88 | DIKTOR | counting, then suspicious | Bugun ham u papkalarni sanadi: yigirma beshta bo'lishi kerak... yigirma to'rtta.
-00:12.88 - 00:16.68 | SHOHRUH | shocked, panicked | To'xta... o'zimniki qani? Men o'zimnikini yozmabman-ku!
-00:16.68 - 00:22.92 | SHOHRUH | excited, fast | Tadris ey-ayga mavzuni yozdim: reja, uch bob, adabiyotlar tayyor! Kechasi o'qib, o'zimga moslab chiqdim.
-00:22.92 - 00:25.73 | DIKTOR | warm, triumphant | Ertalab yigirma beshinchi papka ham joyida edi!
-00:25.73 - 00:29.99 | DIKTOR | energetic, friendly | Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
