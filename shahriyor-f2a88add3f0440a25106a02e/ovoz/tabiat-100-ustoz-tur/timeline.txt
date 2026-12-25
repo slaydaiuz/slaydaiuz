@@ -1,8 +1,0 @@
-TIMELINE  (jami: 00:35.22)
-
-00:00.00 - 00:03.70 | DIKTOR | sokin, hurmatli | Bu tur universitetning eng tajribali vakili: ustoz.
-00:03.70 - 00:07.72 | DIKTOR | jonli, qiziqtiruvchi | Like bosing, oxirida hayron qolasiz!
-00:07.72 - 00:15.00 | DIKTOR | kuzatuvchi, charchoq | Har hafta kechqurunlari u o'tilgan mavzuga o'ttizta test savolini qo'lda tuzadi. Soat — yarim tun.
-00:15.00 - 00:22.13 | DIKTOR | iliq, hayratli | Bu hafta u Tadris ey-ayda Test bo'limiga mavzuni yozdi. Savollarni ko'rib chiqdi, keraklisini qoldirdi.
-00:22.13 - 00:29.69 | DIKTOR | mamnun, iliq | Ertalab guruh testni yechdi. Ustoz esa birinchi marta kechqurun dam oldi.
-00:29.69 - 00:35.22 | DIKTOR | do'stona, aniq | Botni olish uchun izohda BOT deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
