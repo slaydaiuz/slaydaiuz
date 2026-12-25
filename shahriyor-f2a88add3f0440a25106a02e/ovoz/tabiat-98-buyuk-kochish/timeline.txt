@@ -1,8 +1,0 @@
-TIMELINE  (jami: 00:32.99)
-
-00:00.00 - 00:05.71 | DIKTOR | sokin, epik | Har yili dekabrda talabalar buyuk ko'chishni boshlaydi: yotoqxonadan kutubxonaga.
-00:05.71 - 00:08.55 | DIKTOR | jonli, qiziqtiruvchi | Like bosing, oxirida hayron qolasiz!
-00:08.55 - 00:14.75 | DIKTOR | kuzatuvchi, tashvishli | Bu yigit ham yo'lga chiqdi. Maqsad — kurs ishi. Ammo kutubxonada bo'sh joy qolmagan.
-00:14.75 - 00:23.99 | DIKTOR | iliq, hayratli | U ortga qaytdi va Tadris ey-ayga mavzuni yozdi: reja, uch bob, adabiyotlar tayyor. Ikki kecha o'qib, o'ziga moslab chiqdi.
-00:23.99 - 00:27.70 | DIKTOR | mamnun, tantanali | Bu yil u ko'chmadi. Kurs ishi o'zi yetib keldi.
-00:27.70 - 00:32.99 | DIKTOR | do'stona, aniq | Botni olish uchun izohda BOT deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
