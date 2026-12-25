@@ -1,0 +1,23 @@
+﻿1
+00:00:00,000 --> 00:00:05,000
+JAHONGIR: Ustoz ishimni ochib ham ko'rmadi. Birinchi varag'iga qaradi-yu... qaytarib berdi.
+
+2
+00:00:05,000 --> 00:00:07,340
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:07,740 --> 00:00:11,450
+USTOZ: Titul noto'g'ri. Fakultet yo'q, guruh yo'q, o'qituvchi ismi xato.
+
+4
+00:00:11,450 --> 00:00:16,680
+DIKTOR: Jahongir o'n besh betni yozgan edi. Lekin titulni qirq daqiqa tekislab ham to'g'rilay olmagan.
+
+5
+00:00:16,680 --> 00:00:25,230
+DIKTOR: Tadris ey-ayda esa ma'lumotlarni bir marta yozasiz: vazirlik, OTM, fakultet, guruh. Muqova o'zi tayyor: Klassik, Minimal yoki Zamonaviy.
+
+6
+00:00:25,230 --> 00:00:29,460
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
