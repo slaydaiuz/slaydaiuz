@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:05,020
+DIKTOR: Taqdimotga o'ttiz daqiqa qoldi. Ustoz bitta xabar yubordi... va Sardorning yuzi oqarib ketdi.
+
+2
+00:00:05,020 --> 00:00:06,070
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:06,070 --> 00:00:10,660
+USTOZ: Sardor, sizning mavzuingiz boshqa edi: «Raqamli iqtisodiyot».
+
+4
+00:00:10,660 --> 00:00:11,990
+DIKTOR: Bir hafta tayyorlagan slaydlari endi kerak emas. Yangisiga vaqt yo'q.
+
+5
+00:00:11,990 --> 00:00:18,350
+DIKTOR: Sardor Tadris ey-ayga yangi mavzuni yozdi. Ikki-to'rt daqiqada o'n besh slayd tayyor. Birinchi slayd tekin.
+
+6
+00:00:18,350 --> 00:00:21,860
+DIKTOR: Yigirma daqiqa qolganda u slaydlarni o'qib, taqdimotga kirib ketdi.
+
+7
+00:00:21,860 --> 00:00:25,960
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
