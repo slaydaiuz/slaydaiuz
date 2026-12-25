@@ -1,8 +1,0 @@
-TIMELINE  (jami: 00:33.65)
-
-00:00.00 - 00:04.16 | DIKTOR | sokin, sirli pichirlash | Tun. Yotoqxona. Bu yerda noyob tur yashaydi: tungi talaba.
-00:04.16 - 00:07.05 | DIKTOR | jonli, qiziqtiruvchi | Like bosing, oxirida hayron qolasiz!
-00:07.05 - 00:13.65 | DIKTOR | kuzatuvchi, sokin | U kunduzi uxlaydi, kechasi ovga chiqadi. Bugungi o'ljasi: ertalabgacha uchta mustaqil ish.
-00:13.65 - 00:23.21 | DIKTOR | iliq, hayratli | Ammo bu safar u Tadris ey-ayga mavzuni yozdi, rejani o'zi tuzdi. Bir necha daqiqada fayl tayyor. O'qib chiqdi va...
-00:23.21 - 00:27.22 | DIKTOR | tantanali pichirlash | Tarixda birinchi marta bu tur kechasi uxladi.
-00:27.22 - 00:33.65 | DIKTOR | do'stona, aniq | Botni olish uchun izohda BOT deb yozib qoldiring. Bot ssilkasi profildagi ssilkada!
