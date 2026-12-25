@@ -1,0 +1,9 @@
+TIMELINE  (jami: 00:25.96)
+
+00:00.00 - 00:05.02 | DIKTOR | low, tense | Taqdimotga o'ttiz daqiqa qoldi. Ustoz bitta xabar yubordi... va Sardorning yuzi oqarib ketdi.
+00:05.02 - 00:06.07 | DIKTOR | low, mysterious, quick | Like bosing, oxirida hayron qolasiz!
+00:06.07 - 00:10.66 | USTOZ | calm, strict | Sardor, sizning mavzuingiz boshqa edi: «Raqamli iqtisodiyot».
+00:10.66 - 00:11.99 | DIKTOR | dramatic | Bir hafta tayyorlagan slaydlari endi kerak emas. Yangisiga vaqt yo'q.
+00:11.99 - 00:18.35 | DIKTOR | sharp, confident | Sardor Tadris ey-ayga yangi mavzuni yozdi. Ikki-to'rt daqiqada o'n besh slayd tayyor. Birinchi slayd tekin.
+00:18.35 - 00:21.86 | DIKTOR | warm | Yigirma daqiqa qolganda u slaydlarni o'qib, taqdimotga kirib ketdi.
+00:21.86 - 00:25.96 | DIKTOR | energetic, friendly, fast | Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
