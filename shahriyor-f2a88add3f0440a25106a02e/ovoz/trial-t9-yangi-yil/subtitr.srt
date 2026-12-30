@@ -1,0 +1,31 @@
+﻿1
+00:00:00,000 --> 00:00:04,500
+ASADBEK: Soat nol-nol. Hamma bir-birini tabriklayapti... menga esa ustozdan xabar keldi.
+
+2
+00:00:04,500 --> 00:00:06,440
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:06,440 --> 00:00:09,730
+ASADBEK: Mustaqil ish, ikkinchi yanvargacha! Hali boshlamaganman...
+
+4
+00:00:09,730 --> 00:00:12,960
+DIKTOR: Dasturxonda hamma kulyapti. Asadbekning esa yuzi oqarib ketdi.
+
+5
+00:00:12,960 --> 00:00:18,590
+DIKTOR: U Tadris ey-ayga mavzuni yozdi. Bir-uch daqiqada Word fayl keldi: reja, boblar, xulosa, adabiyotlar.
+
+6
+00:00:18,590 --> 00:00:21,380
+DIKTOR: Ertalab o'qib, tahrirlab, ustozga yubordi. Javob keldi:
+
+7
+00:00:21,780 --> 00:00:25,230
+USTOZ: Barakalla! Lekin men o'n ikkinchi yanvargacha degandim.
+
+8
+00:00:25,230 --> 00:00:29,770
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
