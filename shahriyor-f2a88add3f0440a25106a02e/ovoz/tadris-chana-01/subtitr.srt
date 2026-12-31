@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:05,540
+DOSTON: Ta'til. Hamma chana uchyapti... mening esa birdan ustozning gapi esimga tushdi.
+
+2
+00:00:05,540 --> 00:00:08,170
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:08,570 --> 00:00:12,120
+USTOZ: Ta'tildan keyin mustaqil ish topshirasiz. Faqat shu reja bo'yicha!
+
+4
+00:00:12,120 --> 00:00:16,520
+DIKTOR: Noutbuk uyda qolgan. Telefonida esa faqat olti bandli reja surati.
+
+5
+00:00:16,520 --> 00:00:25,390
+DIKTOR: U Tadris ey-ayda «O'zim tuzaman»ni tanlab, olti bandni yozdi. Bir-uch daqiqada Word fayl keldi, aynan shu reja bo'yicha.
+
+6
+00:00:25,390 --> 00:00:31,370
+DIKTOR: Kechqurun o'qib, tahrirlab qo'ydi. Do'stlari esa endi eslashdi: «Qanaqa mustaqil ish?!»
+
+7
+00:00:31,370 --> 00:00:36,160
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
