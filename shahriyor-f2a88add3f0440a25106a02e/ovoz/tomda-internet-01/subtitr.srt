@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:06,630
+LOLA: Ta'tilda buvimnikiga keldim. Internet faqat tomning ustida tutadi... taqdimotim esa endi esimga tushdi!
+
+2
+00:00:06,630 --> 00:00:09,110
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:09,110 --> 00:00:11,450
+DIKTOR: Tashqarida qor. Noutbuk yo'q. Telefonda esa bittagina chiziq internet.
+
+4
+00:00:11,450 --> 00:00:13,840
+LOLA: Bitta ham slayd yo'q...
+
+5
+00:00:13,840 --> 00:00:21,550
+DIKTOR: U tomga chiqib, Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada o'n besh slayd tayyor. Birinchi slayd tekin.
+
+6
+00:00:21,550 --> 00:00:27,480
+DIKTOR: Ertasi kuni Lola tomga qarasa, u yerda navbat: qishloqdagi hamma talabalar telefon ko'tarib turibdi!
+
+7
+00:00:27,480 --> 00:00:31,590
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
