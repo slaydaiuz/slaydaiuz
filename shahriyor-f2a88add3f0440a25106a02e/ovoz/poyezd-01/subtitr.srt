@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:06,990
+BEKZOD: Ta'tilga, uyga ketyapman. Poyezdda kursdoshim yozdi: «Ustoz referat emas, mustaqil ish degan-ku!»
+
+2
+00:00:06,990 --> 00:00:09,400
+DIKTOR: Like bosing, oxirida hayron qolasiz!
+
+3
+00:00:09,400 --> 00:00:11,220
+DIKTOR: Bekzod esa referat yozib qo'ygan. Noutbuk yo'q, oldinda butun tun yo'l.
+
+4
+00:00:11,220 --> 00:00:13,300
+BEKZOD: Hammasi boshidan...
+
+5
+00:00:13,300 --> 00:00:20,730
+DIKTOR: U telefonda Tadris ey-ayni ochib, «Mustaqil ish»ni tanladi, mavzuni yozdi. Bir-uch daqiqada Word fayl keldi: reja, boblar, xulosa, adabiyotlar.
+
+6
+00:00:20,730 --> 00:00:27,580
+DIKTOR: Yo'lda o'qib, tahrirlab chiqdi. Ro'paradagi yigit esa birdan qotib qoldi: u ham referat yozgan ekan!
+
+7
+00:00:27,580 --> 00:00:31,020
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
