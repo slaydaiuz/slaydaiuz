@@ -1,0 +1,47 @@
+﻿1
+00:00:00,000 --> 00:00:03,960
+DIKTOR: Bir kuni Nodirning eshigini... kurs ishi taqillatdi.
+
+2
+00:00:03,960 --> 00:00:07,540
+KURS: Salom! Men kurs ishingman. Boshlaymizmi?
+
+3
+00:00:07,940 --> 00:00:08,930
+NODIR: Ertaga!
+
+4
+00:00:08,930 --> 00:00:13,450
+DIKTOR: Eshik yopildi. Kurs ishi esa bir qarich o'sdi.
+
+5
+00:00:13,850 --> 00:00:14,710
+KURS: Boshlaymizmi?
+
+6
+00:00:14,710 --> 00:00:16,270
+NODIR: Ertaga dedim-ku!
+
+7
+00:00:16,670 --> 00:00:20,520
+DIKTOR: Bir oyda u uydan ham katta bo'lib ketdi.
+
+8
+00:00:20,520 --> 00:00:22,510
+NODIR: Meni yemoqchimisan?!
+
+9
+00:00:22,910 --> 00:00:26,020
+KURS: Yo'q. Men faqat birinchi gapni kutyapman.
+
+10
+00:00:26,020 --> 00:00:31,200
+DIKTOR: Nodir reja tuzdi, birinchi gapni yozdi. Maxluq esa kichraya boshladi.
+
+11
+00:00:31,200 --> 00:00:34,380
+DIKTOR: Reja tuzishga Tadris ey-ay boti yordam beradi.
+
+12
+00:00:34,380 --> 00:00:37,460
+DIKTOR: Sizniki hozir qaysi biri? Raqamini izohda yozing!
