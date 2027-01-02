@@ -1,0 +1,15 @@
+﻿1
+00:00:00,000 --> 00:00:02,830
+KURS: Meni tayyorlash sizdan ko'p narsa talab qilmaydi!
+
+2
+00:00:02,830 --> 00:00:08,630
+KURS: Tadris ey-ay botiga kirib, kurs ishi bo'limida o'zingizga kerakli mavzuni yozsangiz, kifoya!
+
+3
+00:00:08,630 --> 00:00:11,090
+KURS: Bot silkasi profil shapkasida.
+
+4
+00:00:11,090 --> 00:00:14,720
+KURS: Agar erinsangiz, izohga bot deb yozib qoldiring!
