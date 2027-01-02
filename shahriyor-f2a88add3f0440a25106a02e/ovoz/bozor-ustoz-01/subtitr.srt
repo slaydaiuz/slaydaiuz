@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:04,250
+ULUGBEK: Ta'tilda bozorga tushdim. Birdan orqamdan tanish ovoz keldi...
+
+2
+00:00:04,250 --> 00:00:06,500
+USTOZ: Mustaqil ish qanday ketyapti?
+
+3
+00:00:06,900 --> 00:00:08,880
+DIKTOR: Like bosing, oxirida kulasiz!
+
+4
+00:00:08,880 --> 00:00:12,800
+DIKTOR: Ulug'bek qotib qoldi. Chunki u hali bitta so'z ham yozmagan.
+
+5
+00:00:12,800 --> 00:00:22,440
+DIKTOR: Uyga kelib, Tadris ey-ayga mavzuni yozdi, o'n besh betni tanladi. Bir-uch daqiqada Word fayl keldi: reja, boblar, xulosa, adabiyotlar. O'qib, tahrirlab chiqdi.
+
+6
+00:00:22,440 --> 00:00:31,060
+DIKTOR: Ertasiga bozorda yana ustozni ko'rdi. Bu safar qochmadi. Kartoshka qoplari ortida esa uchta kursdoshi yashirinib o'tirardi!
+
+7
+00:00:31,060 --> 00:00:35,490
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
