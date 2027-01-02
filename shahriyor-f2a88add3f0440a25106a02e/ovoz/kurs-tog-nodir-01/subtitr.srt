@@ -1,0 +1,43 @@
+﻿1
+00:00:00,000 --> 00:00:08,370
+DIKTOR: Nodir "kurs ishini ertaga boshlayman" dedi. O'sha kuni yelkasiga bitta kitob tushdi.
+
+2
+00:00:08,370 --> 00:00:10,310
+NODIR: Ertaga!
+
+3
+00:00:10,310 --> 00:00:11,340
+DIKTOR: Yana bitta kitob.
+
+4
+00:00:11,340 --> 00:00:12,510
+NODIR: Ertaga, ertaga!
+
+5
+00:00:12,510 --> 00:00:15,470
+DIKTOR: Bir oyda kitoblar tog'ga aylandi.
+
+6
+00:00:15,470 --> 00:00:18,910
+NODIR: Buvi, buni ko'tara olmayman!
+
+7
+00:00:18,910 --> 00:00:22,850
+DIKTOR: Buvisi tog'dan bitta kitob olib, yerga qo'ydi.
+
+8
+00:00:23,250 --> 00:00:27,290
+BUVI: Bolam, tog'ni ko'tarishmaydi. Unga chiqishadi.
+
+9
+00:00:27,290 --> 00:00:29,750
+DIKTOR: Avval kirish. Keyin boblar. Oxirida xulosa.
+
+10
+00:00:29,750 --> 00:00:35,750
+DIKTOR: Birinchi zina — reja. Uni tuzishga Tadris ey-ay boti yordam beradi.
+
+11
+00:00:35,750 --> 00:00:38,890
+DIKTOR: Siz hozir nechanchi zinadasiz? Izohda yozing!
