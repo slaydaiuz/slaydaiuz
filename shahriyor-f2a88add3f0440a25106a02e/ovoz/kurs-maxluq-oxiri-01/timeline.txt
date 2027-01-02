@@ -1,0 +1,6 @@
+TIMELINE  (jami: 00:14.72)
+
+00:00.00 - 00:02.83 | KURS | cheerful, friendly | Meni tayyorlash sizdan ko'p narsa talab qilmaydi!
+00:02.83 - 00:08.63 | KURS | excited, quick | Tadris ey-ay botiga kirib, kurs ishi bo'limida o'zingizga kerakli mavzuni yozsangiz, kifoya!
+00:08.63 - 00:11.09 | KURS | helpful, quick | Bot silkasi profil shapkasida.
+00:11.09 - 00:14.72 | KURS | playful, teasing | Agar erinsangiz, izohga bot deb yozib qoldiring!
