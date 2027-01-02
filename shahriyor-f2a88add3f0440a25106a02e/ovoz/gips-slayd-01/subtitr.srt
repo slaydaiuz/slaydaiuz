@@ -1,0 +1,27 @@
+﻿1
+00:00:00,000 --> 00:00:06,520
+SHAHZODA: Ta'tilning birinchi kuni muzda sirpanib ketdim. O'ng qo'lim gipsda... taqdimotim esa hali tayyor emas!
+
+2
+00:00:06,520 --> 00:00:08,560
+DIKTOR: Like bosing, oxirida kulasiz!
+
+3
+00:00:08,560 --> 00:00:14,210
+DIKTOR: Chap qo'lda bitta slayd yasashga bir soat ketdi. Oldinda esa yana o'n to'rttasi.
+
+4
+00:00:14,210 --> 00:00:15,500
+SHAHZODA: Ulgurmayman...
+
+5
+00:00:15,500 --> 00:00:22,730
+DIKTOR: U telefonni olib, bitta barmoq bilan Tadris ey-ayga mavzuni yozdi. Ikki-to'rt daqiqada o'n besh slayd tayyor. Birinchi slayd tekin.
+
+6
+00:00:22,730 --> 00:00:31,150
+DIKTOR: Ertasiga dugonalari ko'rgani keldi. Gipsiga «Tuzalib ket» emas, «Bot ssilkasini tashla!» deb yozib ketishdi!
+
+7
+00:00:31,150 --> 00:00:35,420
+DIKTOR: Botni olish uchun izohda bot deb yozib qoldiring. Bot ssilkasi profildagi shapkada!
